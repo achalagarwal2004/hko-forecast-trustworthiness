@@ -1,0 +1,36 @@
+
+[stderr]
+test_bare_range_requires_a_direction_word (__main__.TestBareRangeFallback.test_bare_range_requires_a_direction_word) ... ok
+test_missing_force_keyword (__main__.TestBareRangeFallback.test_missing_force_keyword) ... ok
+test_missing_space_after_force (__main__.TestBareRangeFallback.test_missing_space_after_force) ... ok
+test_east_to_northeast_sector (__main__.TestCompoundDirection.test_east_to_northeast_sector) ... ok
+test_north_to_northwest_wraps_zero (__main__.TestCompoundDirection.test_north_to_northwest_wraps_zero) ... ok
+test_northeast_not_misread_as_north (__main__.TestCompoundDirection.test_northeast_not_misread_as_north) ... ok
+test_bare_offshore_qualifier_without_caveat_word (__main__.TestExposedCaveat.test_bare_offshore_qualifier_without_caveat_word) ... ok
+test_change_without_becoming_keyword (__main__.TestExposedCaveat.test_change_without_becoming_keyword) ... ok
+test_high_ground_caveat_excluded (__main__.TestExposedCaveat.test_high_ground_caveat_excluded) ... ok
+test_mid_sentence_offshore_qualifier (__main__.TestExposedCaveat.test_mid_sentence_offshore_qualifier) ... ok
+test_offshore_caveat_excluded_from_general_range (__main__.TestExposedCaveat.test_offshore_caveat_excluded_from_general_range) ... ok
+test_unrestricted_caveat_widens_range (__main__.TestExposedCaveat.test_unrestricted_caveat_widens_range) ... ok
+test_hko_categories (__main__.TestHKOBeaufortTable.test_hko_categories) ... ok
+test_hko_table_values (__main__.TestHKOBeaufortTable.test_hko_table_values) ... ok
+test_no_gaps_between_forces (__main__.TestHKOBeaufortTable.test_no_gaps_between_forces) ... ok
+test_range_midpoint_rounds_half_up (__main__.TestHKOBeaufortTable.test_range_midpoint_rounds_half_up) ... ok
+test_rounding_boundaries (__main__.TestHKOBeaufortTable.test_rounding_boundaries) ... ok
+test_bare_force_segment_counts (__main__.TestMultiSegment.test_bare_force_segment_counts) ... ok
+test_becoming_unions_day_range (__main__.TestMultiSegment.test_becoming_unions_day_range) ... ok
+test_mixed_qualitative_and_numeric (__main__.TestQualitativeFallback.test_mixed_qualitative_and_numeric) ... ok
+test_qualitative_only (__main__.TestQualitativeFallback.test_qualitative_only) ... ok
+test_beaufort_table_is_contiguous (__main__.TestRobustness.test_beaufort_table_is_contiguous) ... ok
+test_circular_delta (__main__.TestRobustness.test_circular_delta) ... ok
+test_empty_and_none (__main__.TestRobustness.test_empty_and_none) ... ok
+test_unparseable_text (__main__.TestRobustness.test_unparseable_text) ... ok
+test_variable_flag (__main__.TestRobustness.test_variable_flag) ... ok
+test_force_range (__main__.TestSimpleForce.test_force_range) ... ok
+test_light_winds_no_direction (__main__.TestSimpleForce.test_light_winds_no_direction) ... ok
+test_single_force_with_direction (__main__.TestSimpleForce.test_single_force_with_direction) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.001s
+
+OK

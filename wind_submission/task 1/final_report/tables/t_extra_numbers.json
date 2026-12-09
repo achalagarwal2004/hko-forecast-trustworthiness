@@ -1,0 +1,25 @@
+{
+ "obs_between_integer_ranges_pct": 13.1,
+ "kappa_all_leads_ordinary": 0.69,
+ "kappa_all_leads_strong_monsoon": 0.29,
+ "kappa_all_leads_typhoon": 0.52,
+ "force_changes_per_day_typhoon": 2.2,
+ "force_changes_per_day_ordinary": 1.7,
+ "corrected_score_by_day_type": {
+  "ordinary": {
+   "is_hko": 14.1,
+   "is_jma": 13.9,
+   "is_gfs": 13.7
+  },
+  "strong_monsoon": {
+   "is_hko": 25.2,
+   "is_jma": 24.0,
+   "is_gfs": 22.6
+  },
+  "typhoon": {
+   "is_hko": 30.2,
+   "is_jma": 31.2,
+   "is_gfs": 29.8
+  }
+ }
+}

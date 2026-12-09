@@ -1,0 +1,374 @@
+{
+ "overall": {
+  "raw_hko_hit": 33.68873254782325,
+  "raw_hko_is": 62.69074042367737,
+  "raw_hko_w": 15.940806574626052,
+  "raw_hko_gap_pp": 56.97266345978292,
+  "cal_hko_gap_pp": 0.4023936966283226,
+  "raw_jma_hit": 33.40545083817143,
+  "raw_jma_is": 40.84709013650443,
+  "raw_jma_w": 6.699067660746805,
+  "raw_jma_gap_pp": 2.3528819384459663,
+  "cal_jma_gap_pp": -0.5227807347964353,
+  "raw_gfs_hit": 31.184335455352002,
+  "raw_gfs_is": 46.37948853642972,
+  "raw_gfs_w": 7.629881550889536,
+  "raw_gfs_gap_pp": 19.0396476621589,
+  "cal_gfs_gap_pp": -0.003307834681565147,
+  "cal_hko_is": 16.050107148931737,
+  "cal_hko_cov": 77.58650209348296,
+  "cal_hko_w": 10.97714888812288,
+  "cal_jma_is": 15.91244344547046,
+  "cal_jma_cov": 77.62074493750681,
+  "cal_jma_w": 10.364487555022839,
+  "cal_gfs_is": 15.499951597183868,
+  "cal_gfs_cov": 77.41840085918409,
+  "cal_gfs_w": 10.609833357557449,
+  "cal_hko_jma_is": 14.868599830412224,
+  "cal_hko_jma_cov": 77.42929630955531,
+  "cal_hko_jma_w": 9.779719825947724,
+  "cal_hko_gfs_is": 14.751698154950475,
+  "cal_hko_gfs_cov": 77.71257801920713,
+  "cal_hko_gfs_w": 10.011477810446548,
+  "cal_jma_lag_is": 16.35145577628017,
+  "cal_jma_lag_cov": 77.59728473936401,
+  "cal_jma_lag_w": 10.660296794572282,
+  "cal_gfs_lag_is": 15.783785378479838,
+  "cal_gfs_lag_cov": 77.48777694978098,
+  "cal_gfs_lag_w": 10.799376976153257,
+  "cal_clim_is": 18.939636714554762,
+  "cal_clim_cov": 79.46985851479447,
+  "cal_clim_w": 13.59327657322521,
+  "skill_jma_vs_hko": [
+   0.008577120525356974,
+   -0.02776059317198993,
+   0.04367129931466145
+  ],
+  "skill_gfs_vs_hko": [
+   0.0342773756363669,
+   0.0031327401734786682,
+   0.06293962073679125
+  ],
+  "skill_hko_jma_vs_hko": [
+   0.07361367170674327,
+   0.049253385161593305,
+   0.09730780264029623
+  ],
+  "skill_hko_gfs_vs_hko": [
+   0.08089721656890525,
+   0.06072321900941212,
+   0.10063146994253745
+  ],
+  "skill_jma_lag_vs_hko": [
+   -0.03523590461955073,
+   -0.07427210770633386,
+   0.004640025526413191
+  ],
+  "skill_gfs_lag_vs_hko": [
+   0.0005954759565475198,
+   -0.030277719389668684,
+   0.032861772860896095
+  ],
+  "skill_clim_vs_hko": [
+   -0.18003179286035764,
+   -0.21089976665134869,
+   -0.15092358158366267
+  ],
+  "raw_is_diff_jma_minus_hko": [
+   -21.84365028717294,
+   -24.05751332482009,
+   -19.725730528486793
+  ],
+  "raw_is_diff_gfs_minus_hko": [
+   -16.311251887247654,
+   -18.251850821430306,
+   -14.37510213341818
+  ],
+  "n_rows": 64247,
+  "n_dates": 712,
+  "skill_counts": {
+   "jma": {
+    "beats_hko_sig": 5,
+    "worse_sig": 4
+   },
+   "gfs": {
+    "beats_hko_sig": 7,
+    "worse_sig": 0
+   },
+   "hko_jma": {
+    "beats_hko_sig": 11,
+    "worse_sig": 0
+   },
+   "hko_gfs": {
+    "beats_hko_sig": 13,
+    "worse_sig": 0
+   },
+   "clim": {
+    "beats_hko_sig": 0,
+    "worse_sig": 13
+   }
+  }
+ },
+ "ranking": {
+  "mean_rho": {
+   "rho_hko": 0.48369116948879015,
+   "rho_jma": 0.4884014261674088,
+   "rho_gfs": 0.5053172859529237
+  },
+  "mean_auc": {
+   "auc_hko": 0.7579336507509713,
+   "auc_jma": 0.7765195238749532,
+   "auc_gfs": 0.8013207495424213
+  },
+  "rho_diff_jma_minus_hko_ci": [
+   -0.029363032960623463,
+   0.042486713500726726
+  ],
+  "rho_diff_gfs_minus_hko_ci": [
+   -0.013818885468994726,
+   0.05066196006952588
+  ],
+  "rho_gfs_gt_hko_stations": 7,
+  "rho_jma_gt_hko_stations": 6
+ },
+ "shift": {},
+ "direction": {
+  "hko": {
+   "circ_mae": 33.466960826517436,
+   "within_45_pct": 76.75419715884631
+  },
+  "jma": {
+   "circ_mae": 33.13736405510116,
+   "within_45_pct": 76.56478691347395
+  },
+  "gfs": {
+   "circ_mae": 33.696627593628925,
+   "within_45_pct": 75.31640120533793
+  },
+  "n": 23230
+ },
+ "stability": [
+  {
+   "source": "hko",
+   "lead": 2,
+   "rank_consistency": 0.9442837740771672,
+   "norm_revision": 0.13743438796783297
+  },
+  {
+   "source": "hko",
+   "lead": 3,
+   "rank_consistency": 0.8894776118499588,
+   "norm_revision": 0.23424351659926249
+  },
+  {
+   "source": "hko",
+   "lead": 4,
+   "rank_consistency": 0.8486980833409993,
+   "norm_revision": 0.3085790975126816
+  },
+  {
+   "source": "hko",
+   "lead": 5,
+   "rank_consistency": 0.7935992886445671,
+   "norm_revision": 0.38464341286594766
+  },
+  {
+   "source": "hko",
+   "lead": 6,
+   "rank_consistency": 0.7367934643998573,
+   "norm_revision": 0.44947095436020845
+  },
+  {
+   "source": "hko",
+   "lead": 7,
+   "rank_consistency": 0.6552204724494328,
+   "norm_revision": 0.5402295124521737
+  },
+  {
+   "source": "hko",
+   "lead": "flipflops_per_day",
+   "rank_consistency": NaN,
+   "norm_revision": 0.39260312944523473
+  },
+  {
+   "source": "jma",
+   "lead": 2,
+   "rank_consistency": 0.935838548172699,
+   "norm_revision": 0.250364885594499
+  },
+  {
+   "source": "jma",
+   "lead": 3,
+   "rank_consistency": 0.867116866744245,
+   "norm_revision": 0.35339481906982395
+  },
+  {
+   "source": "jma",
+   "lead": 4,
+   "rank_consistency": 0.7750659366490938,
+   "norm_revision": 0.4550439736833079
+  },
+  {
+   "source": "jma",
+   "lead": 5,
+   "rank_consistency": 0.6670529569869497,
+   "norm_revision": 0.5549882185136037
+  },
+  {
+   "source": "jma",
+   "lead": 6,
+   "rank_consistency": 0.5604032295758589,
+   "norm_revision": 0.6530709898373056
+  },
+  {
+   "source": "jma",
+   "lead": 7,
+   "rank_consistency": 0.4930939855411063,
+   "norm_revision": 0.7142958940834805
+  },
+  {
+   "source": "jma",
+   "lead": "flipflops_per_day",
+   "rank_consistency": NaN,
+   "norm_revision": 2.5633001422475106
+  },
+  {
+   "source": "gfs",
+   "lead": 2,
+   "rank_consistency": 0.9420224988315568,
+   "norm_revision": 0.24171663953858838
+  },
+  {
+   "source": "gfs",
+   "lead": 3,
+   "rank_consistency": 0.8672678947667508,
+   "norm_revision": 0.35532361746673624
+  },
+  {
+   "source": "gfs",
+   "lead": 4,
+   "rank_consistency": 0.7806477029550247,
+   "norm_revision": 0.4552838254660638
+  },
+  {
+   "source": "gfs",
+   "lead": 5,
+   "rank_consistency": 0.7114438363037991,
+   "norm_revision": 0.5531323771967517
+  },
+  {
+   "source": "gfs",
+   "lead": 6,
+   "rank_consistency": 0.6097588914728053,
+   "norm_revision": 0.6551518649746424
+  },
+  {
+   "source": "gfs",
+   "lead": 7,
+   "rank_consistency": 0.5268033101003988,
+   "norm_revision": 0.7123222049103632
+  },
+  {
+   "source": "gfs",
+   "lead": "flipflops_per_day",
+   "rank_consistency": NaN,
+   "norm_revision": 2.6358463726884778
+  }
+ ],
+ "typhoon_shift": [
+  {
+   "source": "hko",
+   "band": "cal",
+   "typhoon_misses": 609,
+   "ordinary_misses": 4796,
+   "rescue_typhoon_pct": 28.735632183908045,
+   "rescue_ordinary_pct": 35.40450375312761,
+   "excess_pp": -6.668871569219564,
+   "excess_lo": -17.60382392371745,
+   "excess_hi": 6.195117458108443
+  },
+  {
+   "source": "hko",
+   "band": "raw",
+   "typhoon_misses": 754,
+   "ordinary_misses": 8546,
+   "rescue_typhoon_pct": 32.62599469496021,
+   "rescue_ordinary_pct": 33.18511584366956,
+   "excess_pp": -0.5591211487093406,
+   "excess_lo": -9.836148238698355,
+   "excess_hi": 9.799165275270463
+  },
+  {
+   "source": "jma",
+   "band": "cal",
+   "typhoon_misses": 598,
+   "ordinary_misses": 4946,
+   "rescue_typhoon_pct": 35.45150501672241,
+   "rescue_ordinary_pct": 45.12737565709664,
+   "excess_pp": -9.675870640374235,
+   "excess_lo": -20.55472159986022,
+   "excess_hi": 1.0601846724083626
+  },
+  {
+   "source": "jma",
+   "band": "raw",
+   "typhoon_misses": 1380,
+   "ordinary_misses": 16325,
+   "rescue_typhoon_pct": 22.463768115942027,
+   "rescue_ordinary_pct": 27.24655436447167,
+   "excess_pp": -4.782786248529641,
+   "excess_lo": -10.997304267419734,
+   "excess_hi": 2.077228584202407
+  },
+  {
+   "source": "gfs",
+   "band": "cal",
+   "typhoon_misses": 559,
+   "ordinary_misses": 4906,
+   "rescue_typhoon_pct": 45.25939177101968,
+   "rescue_ordinary_pct": 48.24704443538524,
+   "excess_pp": -2.987652664365564,
+   "excess_lo": -13.635339699962776,
+   "excess_hi": 8.288658438284083
+  },
+  {
+   "source": "gfs",
+   "band": "raw",
+   "typhoon_misses": 1230,
+   "ordinary_misses": 14394,
+   "rescue_typhoon_pct": 33.41463414634146,
+   "rescue_ordinary_pct": 40.968459080172295,
+   "excess_pp": -7.553824933830827,
+   "excess_lo": -14.93007356763173,
+   "excess_hi": 0.20908608969358475
+  }
+ ],
+ "typhoon_scores": [
+  {
+   "typhoon": false,
+   "cal_hko_is": 22.199621983311935,
+   "cal_jma_is": 22.472752366492948,
+   "cal_gfs_is": 21.687351044280405,
+   "cal_clim_is": 26.506440523273504,
+   "cal_hko_hit": 0.7906036768221131,
+   "cal_jma_hit": 0.7836498761354252,
+   "cal_gfs_hit": 0.78521448128993,
+   "raw_hko_hit": 0.6271458994306576,
+   "raw_jma_hit": 0.2874961971402495,
+   "raw_gfs_hit": 0.37159372419488024
+  },
+  {
+   "typhoon": true,
+   "cal_hko_is": 44.06319875669065,
+   "cal_jma_is": 46.565833182601374,
+   "cal_gfs_is": 43.7467955219157,
+   "cal_clim_is": 58.10327635327634,
+   "cal_hko_hit": 0.6427350427350428,
+   "cal_jma_hit": 0.6535612535612536,
+   "cal_gfs_hit": 0.674074074074074,
+   "raw_hko_hit": 0.5606837606837607,
+   "raw_jma_hit": 0.18974358974358974,
+   "raw_gfs_hit": 0.2849002849002849
+  }
+ ]
+}

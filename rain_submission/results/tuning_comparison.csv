@@ -1,0 +1,11 @@
+model,settings,cv_2023_24,test_2025,outcome
+Baseline (mean),–,-0.016,-0.002,A: revision size (R²)
+Linear regression,–,0.047,0.076,A: revision size (R²)
+Random forest (PM3 settings),–,0.046,0.076,A: revision size (R²)
+Random forest (tuned),"max depth 3, max features 1.0, min samples leaf 50",0.048,0.079,A: revision size (R²)
+Gradient boosting (tuned),"learning rate 0.03, max depth 2, min samples leaf 20, n estimators 100",0.049,0.079,A: revision size (R²)
+Baseline (base rate),–,0.5,0.5,B: missed rain day (AUC)
+Logistic regression,–,0.787,0.753,B: missed rain day (AUC)
+Random forest (PM3 settings),–,0.784,0.756,B: missed rain day (AUC)
+Random forest (tuned),"max depth 3, max features 1.0, min samples leaf 100",0.792,0.749,B: missed rain day (AUC)
+Gradient boosting (tuned),"learning rate 0.03, max depth 2, min samples leaf 100, n estimators 100",0.79,0.752,B: missed rain day (AUC)

@@ -1,0 +1,26 @@
+target dates per season: {'Spring': 276, 'Summer': 276, 'Autumn': 273, 'Winter': 280}
+
+===== RELIABILITY BY SEASON (leads pooled) =====
+season                        months  exact_match_pct  within_1_force_pct  weighted_kappa  n_pairs
+Spring              Spring (Mar-May)           42.063              95.407           0.687     2482
+Summer              Summer (Jun-Aug)           37.879              92.918           0.618     2471
+Autumn              Autumn (Sep-Nov)           47.709              92.654           0.681     2423
+Winter Winter / NE monsoon (Dec-Feb)           58.333              96.750           0.699     2400
+
+===== VALIDITY BY SEASON (all lead times 0-9 pooled) =====
+season                        months station  speed_hit_pct  n_speed  speed_below_pct  speed_above_pct  direction_hit_pct  n_direction  median_observed_kmh
+Spring              Spring (Mar-May)      KP           17.2     2758             82.8              0.0               52.4         2656                  9.0
+Spring              Spring (Mar-May)     WGL           62.8     2758             24.6             12.5               48.0         2656                 18.4
+Summer              Summer (Jun-Aug)      KP           12.1     2754             87.6              0.3               35.4         2644                  8.7
+Summer              Summer (Jun-Aug)     WGL           56.6     2704             35.3              8.1               57.6         2594                 18.0
+Autumn              Autumn (Sep-Nov)      KP           11.2     2494             88.7              0.0               68.5         2271                 10.0
+Autumn              Autumn (Sep-Nov)     WGL           60.6     2714             25.1             14.3               66.4         2606                 23.0
+Winter Winter / NE monsoon (Dec-Feb)      KP            6.4     2708             93.6              0.0               70.5         2682                  9.3
+Winter Winter / NE monsoon (Dec-Feb)     WGL           73.8     2708             20.5              5.7               61.5         2682                 23.4
+[write] seasonal/seasonal_reliability.csv
+[write] seasonal/seasonal_validity.csv
+[write] seasonal/seasonal_trends.png
+
+[stderr]
+findfont: Failed to find font weight 600 for DejaVu Sans, now using 700.
+findfont: Failed to find font weight 600 for DejaVu Sans, now using 700.

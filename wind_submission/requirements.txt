@@ -1,0 +1,11 @@
+# Wind analysis (COMP3522 Group A5). Tested with Python 3.10 and 3.13.
+# Versions in brackets are the ones used for the numbers in the report.
+numpy>=1.26          # (2.2.6)
+pandas>=2.0          # (2.3.3)
+scipy>=1.11          # (1.15.3)
+matplotlib>=3.8      # (3.10)
+scikit-learn>=1.4    # (1.7.2)
+statsmodels>=0.14    # (0.15.0)
+
+# Only needed to open and run wind_results.ipynb
+jupyter

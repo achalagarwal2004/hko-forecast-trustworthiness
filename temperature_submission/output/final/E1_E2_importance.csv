@@ -1,0 +1,16 @@
+factor,label,importance_C,sd,model,features
+lead,Days ahead,0.0031,0.0012,Gradient boosting (tuned),hindsight
+sudden,Sudden change,0.0274,0.0034,Gradient boosting (tuned),hindsight
+spring,Spring,0.0056,0.0013,Gradient boosting (tuned),hindsight
+sun_surprise,Sunshine surprise,0.0144,0.0024,Gradient boosting (tuned),hindsight
+rain_fc,Rain in forecast,-0.0014,0.0006,Gradient boosting (tuned),hindsight
+psr_level,PSR level,-0.0004,0.0016,Gradient boosting (tuned),hindsight
+lead,Days ahead,0.0002,0.0005,Gradient boosting (tuned),forecast-time
+spring,Spring,-0.0002,0.0002,Gradient boosting (tuned),forecast-time
+month_sin,Month (sin),0.0105,0.0029,Gradient boosting (tuned),forecast-time
+month_cos,Month (cos),-0.0018,0.0012,Gradient boosting (tuned),forecast-time
+rain_fc,Rain in forecast,0.0005,0.0003,Gradient boosting (tuned),forecast-time
+psr_level,PSR level,0.0014,0.0019,Gradient boosting (tuned),forecast-time
+forecast_range,Forecast range,-0.0026,0.0021,Gradient boosting (tuned),forecast-time
+revision,Revision since yesterday,0.0000,0.0000,Gradient boosting (tuned),forecast-time
+spread,HKO/JMA/GFS disagreement,0.0063,0.0016,Gradient boosting (tuned),forecast-time

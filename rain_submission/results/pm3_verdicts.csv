@@ -1,0 +1,8 @@
+H,Hypothesis,Group test,Regression,Bootstrap CI,Every year,Random forest*,Checks passed,Verdict
+H1,Summer -> bigger revisions,pass,pass,pass,pass,pass,5 / 5,Supported
+H2,Further ahead -> bigger revisions,pass,pass,pass,pass,fail,4 / 5,Supported
+H3,Further ahead -> less skill,pass,pass,pass,pass,pass,5 / 5,Supported
+H4,Rain after a dry spell is missed more,pass,pass,pass,fail,pass,4 / 5,Supported
+H5,A forecast that keeps changing ends up less accurate,pass,fail,pass,pass,fail,3 / 5,Partly supported
+H6,Coastal/island -> PSR overstates rain,pass,pass,pass,pass,pass,5 / 5,Supported
+H7,"Farther from HQ -> higher recall, explained by less rain",pass,pass,pass,pass,pass,5 / 5,Supported

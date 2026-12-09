@@ -1,0 +1,252 @@
+
+===== t2_build.py (2 s) =====
+all rows (HKO, leads 1-7, 2023-25): 99280
+JMA coverage: 0.9963  GFS coverage: 0.6471
+matched 3-source rows 2024-25: 64247 | target dates: 712 | typhoon dates: 51
+year
+2024    347
+2025    365
+Name: target_date, dtype: int64
+lead
+1    9189
+2    9202
+3    9189
+4    9176
+5    9176
+6    9164
+7    9151
+dtype: int64
+
+===== t2_calibrate.py (20 s) =====
+done CCH
+done GI
+done HKA
+done JKB
+done KP
+done LFS
+done SC
+done SE
+done SF
+done SHA
+done TC
+done TKL
+done WGL
+rows: 64247 | NaN bands by source: {'hko_clo': 0, 'jma_clo': 0, 'gfs_clo': 0, 'hko_jma_clo': 0, 'hko_gfs_clo': 0, 'jma_lag_clo': 9151, 'gfs_lag_clo': 9228, 'clim_clo': 0}
+
+===== t2_metrics.py (20 s) =====
+OVERALL {'raw_hko_hit': np.float64(33.689), 'raw_hko_is': np.float64(62.691), 'raw_hko_w': np.float64(15.941), 'raw_hko_gap_pp': np.float64(56.973), 'cal_hko_gap_pp': np.float64(0.402), 'raw_jma_hit': np.float64(33.405), 'raw_jma_is': np.float64(40.847), 'raw_jma_w': np.float64(6.699), 'raw_jma_gap_pp': np.float64(2.353), 'cal_jma_gap_pp': np.float64(-0.523), 'raw_gfs_hit': np.float64(31.184), 'raw_gfs_is': np.float64(46.379), 'raw_gfs_w': np.float64(7.63), 'raw_gfs_gap_pp': np.float64(19.04), 'cal_gfs_gap_pp': np.float64(-0.003), 'cal_hko_is': np.float64(16.05), 'cal_hko_cov': np.float64(77.587), 'cal_hko_w': np.float64(10.977), 'cal_jma_is': np.float64(15.912), 'cal_jma_cov': np.float64(77.621), 'cal_jma_w': np.float64(10.364), 'cal_gfs_is': np.float64(15.5), 'cal_gfs_cov': np.float64(77.418), 'cal_gfs_w': np.float64(10.61), 'cal_hko_jma_is': np.float64(14.869), 'cal_hko_jma_cov': np.float64(77.429), 'cal_hko_jma_w': np.float64(9.78), 'cal_hko_gfs_is': np.float64(14.752), 'cal_hko_gfs_cov': np.float64(77.713), 'cal_hko_gfs_w': np.float64(10.011), 'cal_jma_lag_is': np.float64(16.351), 'cal_jma_lag_cov': np.float64(77.597), 'cal_jma_lag_w': np.float64(10.66), 'cal_gfs_lag_is': np.float64(15.784), 'cal_gfs_lag_cov': np.float64(77.488), 'cal_gfs_lag_w': np.float64(10.799), 'cal_clim_is': np.float64(18.94), 'cal_clim_cov': np.float64(79.47), 'cal_clim_w': np.float64(13.593), 'skill_jma_vs_hko': array([ 0.009, -0.028,  0.044]), 'skill_gfs_vs_hko': array([0.034, 0.003, 0.063]), 'skill_hko_jma_vs_hko': array([0.074, 0.049, 0.097]), 'skill_hko_gfs_vs_hko': array([0.081, 0.061, 0.101]), 'skill_jma_lag_vs_hko': array([-0.035, -0.074,  0.005]), 'skill_gfs_lag_vs_hko': array([ 0.001, -0.03 ,  0.033]), 'skill_clim_vs_hko': array([-0.18 , -0.211, -0.151]), 'raw_is_diff_jma_minus_hko': array([-21.844, -24.058, -19.726]), 'raw_is_diff_gfs_minus_hko': array([-16.311, -18.252, -14.375]), 'n_rows': np.int64(64247), 'n_dates': np.int64(712), 'skill_counts': {'jma': {'beats_hko_sig': 5, 'worse_sig': 4}, 'gfs': {'beats_hko_sig': 7, 'worse_sig': 0}, 'hko_jma': {'beats_hko_sig': 11, 'worse_sig': 0}, 'hko_gfs': {'beats_hko_sig': 13, 'worse_sig': 0}, 'clim': {'beats_hko_sig': 0, 'worse_sig': 13}}}
+   station  raw_hko_hit  raw_jma_hit  raw_gfs_hit  cal_hko_is  cal_jma_is  cal_gfs_is  cal_hko_gfs_is  cal_clim_is  skill_gfs_vs_hko  skill_gfs_lo  skill_gfs_hi  skill_jma_vs_hko  skill_hko_gfs_vs_hko  bias_hko  bias_jma  bias_gfs
+0       TC        69.52        17.31        29.23       26.23       26.80       24.82           23.68        32.05              0.05          0.01          0.09             -0.02                  0.10      1.14     -9.91     -6.91
+1       GI        68.86        20.24        33.75       23.87       26.21       22.80           21.35        28.83              0.05          0.00          0.09             -0.10                  0.11      2.34     -8.70     -5.70
+2      WGL        64.92        22.43        35.18       26.55       30.17       26.47           23.57        34.83              0.00         -0.05          0.05             -0.14                  0.11      2.82     -8.23     -5.23
+3      CCH        55.68        37.30        43.07       22.09       21.13       22.18           21.12        25.23             -0.00         -0.05          0.04              0.04                  0.04      6.04     -5.01     -2.01
+4       SC        52.27        42.97        41.48       20.01       16.58       19.98           18.75        22.79              0.00         -0.04          0.04              0.17                  0.06      7.26     -3.79     -0.79
+5      HKA        46.56        48.38        47.21       14.97       13.91       14.61           13.94        17.45              0.02         -0.02          0.07              0.07                  0.07      8.44     -2.61      0.39
+6      LFS        28.31        61.34        42.43       13.41       11.36       12.94           12.75        14.56              0.03         -0.00          0.07              0.15                  0.05     11.08      0.02      3.04
+7       SE        15.69        41.84        33.23       12.19       12.61       10.96           10.89        13.59              0.10          0.06          0.14             -0.03                  0.11     13.73      2.68      5.68
+8       SF        14.30        39.46        29.43       14.77       15.79       13.74           13.75        17.24              0.07          0.04          0.10             -0.07                  0.07     14.01      2.96      5.96
+9       KP        11.95        43.41        31.27        9.07        9.19        8.07            7.90        10.74              0.11          0.07          0.15             -0.01                  0.13     14.10      3.12      6.06
+10     SHA         4.64        20.19        15.07        8.72        7.69        8.38            8.25         9.68              0.04          0.01          0.07              0.12                  0.05     16.85      5.80      8.80
+11     TKL         3.09        19.55        13.29       10.28        9.07       10.35            9.85        11.64             -0.01         -0.04          0.03              0.12                  0.04     17.11      6.06      9.06
+12     JKB         1.61        20.21        10.81        6.30        6.15        5.98            5.78         7.34              0.05          0.01          0.09              0.02                  0.08     17.21      6.16      9.16
+   station  rho_hko  auc_hko  rho_jma  auc_jma  rho_gfs  auc_gfs
+0       TC    0.624    0.790    0.536    0.805    0.593    0.815
+1       GI    0.602    0.787    0.557    0.749    0.603    0.852
+2      WGL    0.702    0.793    0.551    0.766    0.649    0.849
+3      CCH    0.567    0.752    0.580    0.801    0.532    0.786
+4       SC    0.507    0.776    0.664    0.872    0.447    0.772
+5      HKA    0.454    0.749    0.610    0.833    0.497    0.790
+6      LFS    0.395    0.749    0.591    0.835    0.383    0.765
+7       SE    0.393    0.722    0.213    0.660    0.513    0.817
+8       SF    0.260    0.738    0.075    0.652    0.445    0.826
+9       KP    0.488    0.758    0.435    0.684    0.590    0.843
+10     SHA    0.343    0.664    0.538    0.796    0.362    0.715
+11     TKL    0.427    0.793    0.503    0.838    0.405    0.760
+12     JKB    0.526    0.782    0.494    0.803    0.550    0.826
+{'mean_rho': {'rho_hko': 0.48369116948879015, 'rho_jma': 0.4884014261674088, 'rho_gfs': 0.5053172859529237}, 'mean_auc': {'auc_hko': 0.7579336507509713, 'auc_jma': 0.7765195238749532, 'auc_gfs': 0.8013207495424213}, 'rho_diff_jma_minus_hko_ci': [-0.029363032960623463, 0.042486713500726726], 'rho_diff_gfs_minus_hko_ci': [-0.013818885468994726, 0.05066196006952588], 'rho_gfs_gt_hko_stations': 7, 'rho_jma_gt_hko_stations': 6}
+   source               lead  rank_consistency  norm_revision
+0     hko                  2             0.944          0.137
+1     hko                  3             0.889          0.234
+2     hko                  4             0.849          0.309
+3     hko                  5             0.794          0.385
+4     hko                  6             0.737          0.449
+5     hko                  7             0.655          0.540
+6     hko  flipflops_per_day               NaN          0.393
+7     jma                  2             0.936          0.250
+8     jma                  3             0.867          0.353
+9     jma                  4             0.775          0.455
+10    jma                  5             0.667          0.555
+11    jma                  6             0.560          0.653
+12    jma                  7             0.493          0.714
+13    jma  flipflops_per_day               NaN          2.563
+14    gfs                  2             0.942          0.242
+15    gfs                  3             0.867          0.355
+16    gfs                  4             0.781          0.455
+17    gfs                  5             0.711          0.553
+18    gfs                  6             0.610          0.655
+19    gfs                  7             0.527          0.712
+20    gfs  flipflops_per_day               NaN          2.636
+         cal_hko_is  cal_jma_is  cal_gfs_is  cal_clim_is  cal_hko_hit  cal_jma_hit  cal_gfs_hit  raw_hko_hit  raw_jma_hit  raw_gfs_hit
+typhoon                                                                                                                               
+False         22.20       22.47       21.69        26.51         0.79         0.78         0.79         0.63         0.29         0.37
+True          44.06       46.57       43.75        58.10         0.64         0.65         0.67         0.56         0.19         0.28
+  source band  typhoon_misses  ordinary_misses  rescue_typhoon_pct  rescue_ordinary_pct  excess_pp  excess_lo  excess_hi
+0    hko  cal             609             4796                28.7                 35.4       -6.7      -17.6        6.2
+1    hko  raw             754             8546                32.6                 33.2       -0.6       -9.8        9.8
+2    jma  cal             598             4946                35.5                 45.1       -9.7      -20.6        1.1
+3    jma  raw            1380            16325                22.5                 27.2       -4.8      -11.0        2.1
+4    gfs  cal             559             4906                45.3                 48.2       -3.0      -13.6        8.3
+5    gfs  raw            1230            14394                33.4                 41.0       -7.6      -14.9        0.2
+{'hko': {'circ_mae': 33.466960826517436, 'within_45_pct': 76.75419715884631}, 'jma': {'circ_mae': 33.13736405510116, 'within_45_pct': 76.56478691347395}, 'gfs': {'circ_mae': 33.696627593628925, 'within_45_pct': 75.31640120533793}, 'n': 23230}
+      cal_hko_is  cal_jma_is  cal_gfs_is  cal_hko_gfs_is  cal_jma_lag_is  cal_gfs_lag_is  cal_clim_is  raw_hko_hit  raw_jma_hit  raw_gfs_hit
+lead                                                                                                                                        
+1          14.67       13.18       13.37           12.67           13.83           14.00        18.54         0.37         0.35         0.33
+2          15.13       13.76       14.14           13.35           14.84           14.67        18.82         0.36         0.35         0.32
+3          15.50       14.70       14.60           13.93           15.77           15.22        18.83         0.35         0.34         0.32
+4          15.83       15.70       15.19           14.58           16.86           15.90        18.83         0.34         0.33         0.32
+5          16.54       16.95       16.17           15.42           18.05           16.96        19.18         0.33         0.33         0.30
+6          17.10       18.18       17.00           16.22           18.77           17.96        19.19         0.32         0.32         0.30
+7          17.59       18.94       18.05           17.11             NaN             NaN        19.20         0.30         0.32         0.30
+           raw_hko_hit  raw_jma_hit  raw_gfs_hit  cal_hko_is  cal_jma_is  cal_gfs_is  cal_hko_gfs_is  cal_clim_is
+exposure                                                                                                         
+Exposed           0.62         0.28         0.37       23.75       24.18       23.25           21.69        28.75
+Semi-open         0.26         0.48         0.38       13.83       13.42       13.06           12.83        15.71
+Sheltered         0.05         0.26         0.18        8.59        8.01        8.20            7.95         9.84
+
+===== t2_aligned.py (4 s) =====
+              group  lead source     n    MAE   bias  within_5kmh_pct  skill_vs_normal
+0   All 13 stations     1    HKO  9189  11.29  10.39            24.95            -1.74
+1   All 13 stations     1    JMA  9189   5.62  -0.65            53.80            -0.36
+2   All 13 stations     1    GFS  9189   6.40   2.14            47.82            -0.55
+18  All 13 stations     7    HKO  9151  11.34   9.83            22.12            -1.70
+19  All 13 stations     7    JMA  9151   6.43  -1.19            50.15            -0.53
+20  All 13 stations     7    GFS  9151   7.42   2.24            42.63            -0.77
+21          Exposed     1    HKO  3542   6.40   4.18            47.23            -0.02
+22          Exposed     1    JMA  3542   7.21  -6.86            43.79            -0.15
+23          Exposed     1    GFS  3542   5.80  -4.08            52.12             0.08
+39          Exposed     7    HKO  3527   7.27   3.58            41.03            -0.13
+40          Exposed     7    JMA  3527   8.64  -7.44            39.41            -0.35
+41          Exposed     7    GFS  3527   7.33  -4.01            44.88            -0.14
+42        Semi-open     1    HKO  2833  12.17  12.05            17.01            -2.56
+43        Semi-open     1    JMA  2833   3.58   1.00            76.00            -0.05
+44        Semi-open     1    GFS  2833   5.21   3.79            58.56            -0.52
+60        Semi-open     7    HKO  2822  11.78  11.48            16.48            -2.37
+61        Semi-open     7    JMA  2822   4.50   0.46            65.59            -0.29
+62        Semi-open     7    GFS  2822   6.23   3.89            50.25            -0.78
+63        Sheltered     1    HKO  2814  16.54  16.54             4.90            -6.94
+64        Sheltered     1    JMA  2814   5.66   5.51            44.07            -1.71
+65        Sheltered     1    GFS  2814   8.34   8.30            31.59            -3.00
+81        Sheltered     7    HKO  2802  16.02  16.02             4.00            -6.52
+82        Sheltered     7    JMA  2802   5.59   5.01            48.11            -1.62
+83        Sheltered     7    GFS  2802   8.74   8.43            32.12            -3.10
+source    GFS    HKO    JMA
+station                    
+CCH      5.28   7.53   5.89
+GI       6.97   6.05   9.03
+HKA      4.54   8.92   3.78
+JKB      9.20  17.21   6.32
+KP       6.43  14.11   4.09
+LFS      5.17  11.25   2.82
+SC       5.40   8.18   4.72
+SE       6.30  13.78   4.48
+SF       6.59  14.06   5.12
+SHA      8.91  16.85   6.01
+TC       7.97   5.97  10.24
+TKL      9.18  17.11   6.25
+WGL      7.10   6.40   9.33
+   station   exposure first second  first_closer_pct  second_closer_pct  tie_pct  first_closer_ci_lo  first_closer_ci_hi  median_gap_kmh  wilcoxon_p_lead1
+0      CCH    Exposed   HKO    JMA              41.2               58.8      0.0                38.2                44.3            -1.6               0.0
+1      CCH    Exposed   HKO    GFS              35.6               64.4      0.0                32.8                38.4            -2.4               0.0
+2      CCH    Exposed   JMA    GFS              45.6               54.3      0.1                43.1                48.0            -0.4               0.0
+3       GI    Exposed   HKO    JMA              65.4               34.6      0.0                62.3                68.3             2.8               0.0
+4       GI    Exposed   HKO    GFS              56.7               43.3      0.0                53.7                59.8             1.1               0.0
+5       GI    Exposed   JMA    GFS              37.3               62.7      0.0                34.7                39.7            -1.5               0.0
+6      HKA  Semi-open   HKO    JMA              25.1               74.9      0.0                22.5                27.6            -5.3               0.0
+7      HKA  Semi-open   HKO    GFS              25.1               74.9      0.0                22.8                27.5            -4.2               0.0
+8      HKA  Semi-open   JMA    GFS              55.1               44.9      0.1                52.7                57.5             0.4               0.0
+9      JKB  Sheltered   HKO    JMA               1.9               98.1      0.0                 1.4                 2.5           -11.2               0.0
+10     JKB  Sheltered   HKO    GFS               8.4               91.6      0.0                 7.1                 9.6            -7.9               0.0
+11     JKB  Sheltered   JMA    GFS              66.1               33.9      0.0                63.4                68.6             2.2               0.0
+12      KP  Sheltered   HKO    JMA               4.2               95.8      0.0                 3.3                 5.2           -10.5               0.0
+13      KP  Sheltered   HKO    GFS               9.2               90.8      0.0                 7.9                10.5            -7.7               0.0
+14      KP  Sheltered   JMA    GFS              63.7               36.3      0.0                61.0                66.3             1.6               0.0
+15     LFS  Semi-open   HKO    JMA              11.9               88.1      0.0                10.2                13.8            -9.1               0.0
+16     LFS  Semi-open   HKO    GFS              16.6               83.4      0.0                14.7                18.6            -6.2               0.0
+17     LFS  Semi-open   JMA    GFS              66.3               33.6      0.1                64.1                68.5             1.5               0.0
+18      SC    Exposed   HKO    JMA              34.0               66.0      0.0                31.2                36.9            -3.1               0.0
+19      SC    Exposed   HKO    GFS              33.9               66.1      0.0                31.2                36.7            -2.8               0.0
+20      SC    Exposed   JMA    GFS              55.0               45.0      0.1                52.6                57.4             0.5               0.0
+21      SE  Semi-open   HKO    JMA               6.6               93.4      0.0                 5.3                 7.9            -9.9               0.0
+22      SE  Semi-open   HKO    GFS              10.6               89.4      0.0                 9.2                12.2            -7.5               0.0
+23      SE  Semi-open   JMA    GFS              60.1               39.9      0.0                57.5                62.6             1.1               0.0
+24      SF  Semi-open   HKO    JMA               6.5               93.5      0.0                 5.4                 7.8            -9.4               0.0
+25      SF  Semi-open   HKO    GFS              10.0               90.0      0.0                 8.7                11.4            -7.5               0.0
+26      SF  Semi-open   JMA    GFS              59.1               40.8      0.0                56.6                61.6             0.9               0.0
+27     SHA  Sheltered   HKO    JMA               2.1               97.9      0.0                 1.5                 2.7           -11.2               0.0
+28     SHA  Sheltered   HKO    GFS               8.6               91.4      0.0                 7.3                 9.9            -7.9               0.0
+29     SHA  Sheltered   JMA    GFS              66.4               33.6      0.0                63.8                68.9             2.1               0.0
+30      TC    Exposed   HKO    JMA              72.2               27.8      0.0                69.4                75.0             4.2               0.0
+31      TC    Exposed   HKO    GFS              62.4               37.6      0.0                59.6                65.1             1.9               0.0
+32      TC    Exposed   JMA    GFS              36.2               63.8      0.0                33.6                38.6            -1.6               0.0
+33     TKL  Sheltered   HKO    JMA               2.0               98.0      0.0                 1.4                 2.6           -11.2               0.0
+34     TKL  Sheltered   HKO    GFS               8.4               91.6      0.0                 7.2                 9.6            -7.9               0.0
+35     TKL  Sheltered   JMA    GFS              66.7               33.3      0.0                64.1                69.2             2.2               0.0
+36     WGL    Exposed   HKO    JMA              61.2               38.8      0.0                58.0                64.2             2.9               0.0
+37     WGL    Exposed   HKO    GFS              52.5               47.5      0.0                49.5                55.7             0.5               0.2
+38     WGL    Exposed   JMA    GFS              36.4               63.6      0.1                34.0                38.8            -1.5               0.0
+                     factor                    group  n_rows  n_days  HKO MAE  HKO bias  JMA MAE  JMA bias  GFS MAE  GFS bias  JMA extra error vs HKO  GFS extra error vs HKO
+0                    Season                   Autumn   16343     182    12.08     10.57     6.96     -1.65     7.44      1.63                   -5.12                   -4.64
+1                    Season                   Spring   16730     184     9.57      8.12     5.53     -0.80     6.10      1.15                   -4.04                   -3.46
+2                    Season                   Summer   16731     184    10.33      9.22     5.62     -0.35     6.60      2.34                   -4.71                   -3.73
+3                    Season                   Winter   14443     162    13.71     13.12     5.95     -0.76     7.34      3.49                   -7.77                   -6.38
+4            Weather regime                 Ordinary   54934     607    11.12     10.33     5.46     -0.49     6.32      2.19                   -5.65                   -4.80
+5            Weather regime           Strong monsoon    4778      54    12.23      8.65     9.45     -2.97    10.21      1.95                   -2.78                   -2.02
+6            Weather regime         Typhoon-affected    4535      51    13.05      9.59     9.02     -3.53     9.74      1.29                   -4.04                   -3.31
+7   Wind strength at Waglan      Calm (bottom third)   21727     240     9.45      9.03     3.93      0.75     4.61      2.18                   -5.52                   -4.84
+8   Wind strength at Waglan  Moderate (middle third)   21398     237    11.92     11.23     5.64     -0.49     6.41      1.78                   -6.28                   -5.51
+9   Wind strength at Waglan        Windy (top third)   21122     235    12.68     10.22     8.53     -2.98     9.61      2.37                   -4.16                   -3.08
+10         Station exposure                  Exposed   24764     712     6.83      3.92     7.84     -7.13     6.54     -4.13                    1.01                   -0.28
+11         Station exposure                Semi-open   19809     712    12.00     11.82     4.05      0.76     5.65      3.77                   -7.95                   -6.35
+12         Station exposure                Sheltered   19674     712    16.34     16.33     5.68      5.30     8.45      8.29                  -10.66                   -7.89
+  source  n_days  ...  big_revision_pct  revision_over_sd
+0    HKO     703  ...            13.751             0.163
+1    JMA     703  ...             3.011             0.315
+2    GFS     703  ...             9.910             0.337
+
+[3 rows x 6 columns]
+
+===== t2_factor_alignment.py (1 s) =====
+                               factor       version source  other  problem  gap_kmh  ci_lo  ci_hi  significant
+0           H1 Lead time (7 vs 1 day)  as published    HKO   4.40     4.98     0.59   0.30   0.90         True
+1           H1 Lead time (7 vs 1 day)  as published    JMA   3.03     3.81     0.78   0.52   1.05         True
+2           H1 Lead time (7 vs 1 day)  as published    GFS   3.48     4.30     0.82   0.53   1.10         True
+3           H1 Lead time (7 vs 1 day)     corrected    HKO   0.44     0.59     0.15   0.03   0.28         True
+4           H1 Lead time (7 vs 1 day)     corrected    JMA   0.45     0.69     0.25   0.10   0.40         True
+5           H1 Lead time (7 vs 1 day)     corrected    GFS   0.41     0.61     0.20   0.08   0.34         True
+6             H2 Sheltered vs exposed  as published    HKO   1.58     8.49     6.91   6.61   7.21         True
+7             H2 Sheltered vs exposed  as published    JMA   4.97     3.04    -1.93  -2.32  -1.57         True
+8             H2 Sheltered vs exposed  as published    GFS   3.61     5.27     1.66   1.31   2.02         True
+9             H2 Sheltered vs exposed     corrected    HKO   0.77     0.30    -0.47  -0.62  -0.34         True
+10            H2 Sheltered vs exposed     corrected    JMA   0.88     0.28    -0.61  -0.78  -0.45         True
+11            H2 Sheltered vs exposed     corrected    GFS   0.75     0.28    -0.46  -0.61  -0.32         True
+12  H3 Strong forecast (HKO force 5+)  as published    HKO   4.11     6.40     2.29   2.00   2.59         True
+13  H3 Strong forecast (HKO force 5+)  as published    JMA   3.11     4.46     1.36   1.05   1.67         True
+14  H3 Strong forecast (HKO force 5+)  as published    GFS   3.43     5.12     1.69   1.39   1.98         True
+15  H3 Strong forecast (HKO force 5+)     corrected    HKO   0.58     0.65     0.07  -0.10   0.26        False
+16  H3 Strong forecast (HKO force 5+)     corrected    JMA   0.56     0.79     0.23   0.01   0.45         True
+17  H3 Strong forecast (HKO force 5+)     corrected    GFS   0.50     0.65     0.16  -0.03   0.34        False
+{'raw_hko': np.float64(4.67), 'raw_jma': np.float64(3.41), 'raw_gfs': np.float64(3.87), 'cor_hko': np.float64(0.51), 'cor_jma': np.float64(0.55), 'cor_gfs': np.float64(0.49)}
+
+===== verify_t2.py (4 s) =====
+PASS  matched rows: 64247.000 vs 64247.000
+PASS  raw HKO hit %: 33.689 vs 33.689
+PASS  raw JMA hit %: 33.405 vs 33.405
+PASS  raw GFS hit %: 31.184 vs 31.184
+PASS  calibrated IS KP hko (sklearn vs statsmodels): 9.068 vs 9.068
+PASS  calibrated IS KP gfs (sklearn vs statsmodels): 8.073 vs 8.073
+PASS  calibrated IS WGL hko (sklearn vs statsmodels): 26.550 vs 26.550
+PASS  calibrated IS WGL gfs (sklearn vs statsmodels): 26.473 vs 26.473
+PASS  both test years present: 2.000 vs 2.000
+PASS  KP Jan clim p10: 4.600 vs 4.600
+
+10/10 PASS

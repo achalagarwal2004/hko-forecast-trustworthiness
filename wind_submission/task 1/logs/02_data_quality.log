@@ -1,0 +1,76 @@
+
+==========================================================================
+1. FORECAST ARCHIVE COVERAGE
+==========================================================================
+issue days covered      : 1096 of 1096 calendar days
+days with NO snapshot   : 0
+days with <4 snapshots  : 128  (archive nominal cadence is 4/day)
+  e.g. [('2023-01-02', 3), ('2023-01-05', 3), ('2023-01-10', 3), ('2023-01-14', 3), ('2023-01-16', 3), ('2023-01-21', 2), ('2023-01-23', 3), ('2023-02-12', 3)]
+
+==========================================================================
+2. LEAD-TIME BALANCE
+==========================================================================
+lead_time_days
+0    2053
+1    4264
+2    4264
+3    4264
+4    4264
+5    4264
+6    4264
+7    4264
+8    4264
+9    2211
+
+NOTE: lead 0 and lead 9 are under-represented by design - bulletins
+issued later in the day drop 'today' and add a 9th day. Weight or
+restrict to leads 1-8 if a balanced panel is needed.
+
+==========================================================================
+3. FORECAST WIND TEXT / PARSER
+==========================================================================
+rows                          : 38376   distinct strings: 1273
+parsed successfully           :  38376  (100.00%)
+FAILED to parse               :      0  ( 0.00%)
+no direction stated           :   1281  ( 3.34%)  <- cannot be direction-verified
+exposed (offshore/high ground):   9666  (25.19%)  <- excluded from general band
+multi-segment ('becoming')    :   3525  ( 9.19%)  <- widened band, weaker test
+gale+ (force>=8, cyclone)     :     70  ( 0.18%)  <- out of scope, excluded
+qualitative fallback used     :      2  ( 0.01%)
+
+==========================================================================
+4. OBSERVED (GROUND TRUTH) COMPLETENESS
+==========================================================================
+
+KP (King's Park) - study window 2023-01-01..2025-12-31
+  last published observation : 2025-12-31
+  days absent from file (not yet published) : 0
+  speed    : non-null 1074 | NULL WITHIN PUBLISHED RANGE  22 | incomplete-day flag '#' 6
+             outage run(s): 2025-10-09..2025-10-30
+  direction: non-null 1061 | NULL WITHIN PUBLISHED RANGE  35 | incomplete-day flag '#' 6
+             outage run(s): 2025-09-26..2025-10-30
+  direction domain (all years): min 10 max 360 | zeros: 0  -> 360 encodes North, 0 unused
+
+WGL (Waglan Island) - study window 2023-01-01..2025-12-31
+  last published observation : 2025-12-31
+  days absent from file (not yet published) : 0
+  speed    : non-null 1091 | NULL WITHIN PUBLISHED RANGE   5 | incomplete-day flag '#' 9
+             outage run(s): 2023-08-11..2023-08-15
+  direction: non-null 1091 | NULL WITHIN PUBLISHED RANGE   5 | incomplete-day flag '#' 9
+             outage run(s): 2023-08-11..2023-08-15
+  direction domain (all years): min 10 max 360 | zeros: 0  -> 360 encodes North, 0 unused
+
+==========================================================================
+5. ITEMS TO RAISE AT THE PROGRESS MEETING
+==========================================================================
+  1. Station HKO (Observatory HQ) publishes NO wind data - the wind scope CANNOT use the same station as temperature/rainfall. Using KP + WGL.
+  2. King's Park is sheltered relative to the forecast's implied band - see section 4 above for this window's exact median/below-band figures. The low KP hit rate measures station exposure, not forecast skill. Waglan is the defensible verification station for forecast wind force.
+  3. No observation lag in this window - actuals are fully published through 2025-12-31 for every station. (This differs from an earlier pilot window ending inside the still-unpublished present.)
+  4. The dataType=fnd JSON endpoint is NOT in the data.gov.hk archive. Historical forecasts come from the RSS feed instead.
+  5. See section 3 above for the exact share of forecast rows with no direction stated - those are excluded from the direction test, not counted as misses.
+  6. Archive snapshot timestamps drift (0801 vs 0802); get-file needs the exact timestamp from list-file-versions or it 404s.
+  7. Check section 4 above for any station outage runs in THIS window - any cross-station comparison must use the common date subset, or an outage period will bias the two stations differently.
+  8. A prior run's leftover raw snapshot files can sit in the same data/raw/forecast_rss/ directory as this run's files (filenames never collide). load_all_snapshots() filters by cfg.STUDY_START/STUDY_END by default - verify 'issue days covered' in section 1 above equals the window's calendar day count, or a rebuild after changing the window silently includes the previous window's non-overlapping tail too.
+
+[stderr]
+[parse_rss] 4264 snapshots -> 38376 forecast rows

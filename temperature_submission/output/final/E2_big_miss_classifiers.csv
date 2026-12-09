@@ -1,0 +1,4 @@
+model,best_params,cv_auc,test_auc_2025
+Logistic regression,,,0.5953
+Random Forest (tuned),"{'max_depth': 8, 'min_samples_leaf': 20}",0.6329,0.5963
+Gradient boosting (tuned),"{'learning_rate': 0.03, 'max_depth': 3, 'max_iter': 100, 'min_samples_leaf': 20}",0.6314,0.6130

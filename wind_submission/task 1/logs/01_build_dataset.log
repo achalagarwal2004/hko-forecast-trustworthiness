@@ -1,0 +1,18 @@
+[write] forecast_wind_parsed.csv: 38376 snapshot-level rows
+[write] wind_forecast_actual.csv: 21904 rows = one per (target date, lead time, station); 1105 target dates, lead times 0-9, 2 stations (days at the window edges lack some lead times)
+
+target_date range : 2023-01-01 -> 2026-01-09
+rows with actuals : 21634/21904 (actuals stop at 2026-01-09)
+
+handoff schema preview:
+  target_date  lead_time_days station forecast_wind_category  actual_wind_speed_kmh  actual_wind_direction_deg  issue_date      issue_datetime       snapshot                forecast_wind_text
+0  2023-01-01               0      KP               moderate                    6.9                       20.0  2023-01-01 2023-01-01 00:00:00  20230101-0201                Northeast force 4.
+1  2023-01-01               0     WGL               moderate                   23.4                       10.0  2023-01-01 2023-01-01 00:00:00  20230101-0201                Northeast force 4.
+2  2023-01-02               0      KP               moderate                    7.8                       20.0  2023-01-02 2023-01-02 07:50:00  20230102-0801  North to northeast force 3 to 4.
+3  2023-01-02               1      KP               moderate                    7.8                       20.0  2023-01-01 2023-01-01 00:00:00  20230101-0201           Northeast force 3 to 4.
+4  2023-01-02               0     WGL               moderate                   21.8                       20.0  2023-01-02 2023-01-02 07:50:00  20230102-0801  North to northeast force 3 to 4.
+5  2023-01-02               1     WGL               moderate                   21.8                       20.0  2023-01-01 2023-01-01 00:00:00  20230101-0201           Northeast force 3 to 4.
+
+[stderr]
+[parse_rss] 4264 snapshots -> 38376 forecast rows
+[parse_rss] 4264 snapshots -> 38376 forecast rows

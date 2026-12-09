@@ -1,0 +1,6 @@
+PSR category,OR coastal vs inland-urban,ci_low,ci_high,p
+Low,0.609,0.515,0.72,0.0
+Medium Low,0.64,0.566,0.724,0.0
+Medium,0.659,0.583,0.746,0.0
+Medium High,0.678,0.587,0.782,0.0
+High,0.714,0.579,0.881,0.002

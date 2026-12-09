@@ -1,0 +1,4 @@
+,main_coef,main_p,alt_coef,alt_p
+p10:coastal,0.0227,0.2807,0.0212,0.2581
+p10:lead_time_days,-0.0197,0.0013,-0.017,0.0018
+coastal,-0.5298,0.0,-0.5208,0.0

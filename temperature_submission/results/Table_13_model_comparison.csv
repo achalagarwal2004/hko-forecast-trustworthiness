@@ -1,0 +1,10 @@
+features,model,cv_mae_2023_24,test_mae_2025,test_r2_2025,best_params
+hindsight (PM3 factors),Baseline (median error),,0.6980,-0.0547,
+hindsight (PM3 factors),Linear regression,0.6684,0.6944,0.0922,
+hindsight (PM3 factors),Random Forest (PM3 settings),0.6716,0.6987,0.0641,"n_estimators=500, min_samples_leaf=20"
+hindsight (PM3 factors),Random Forest (tuned),0.6664,0.6953,0.0782,"{'max_depth': 8, 'max_features': 0.5, 'min_samples_leaf': 50}"
+hindsight (PM3 factors),Gradient boosting (tuned),0.6578,0.6827,0.0441,"{'learning_rate': 0.03, 'max_depth': 3, 'max_iter': 100, 'min_samples_leaf': 50}"
+forecast-time only,Baseline (median error),,0.7009,-0.0556,
+forecast-time only,Linear regression,0.7075,0.7221,0.0272,
+forecast-time only,Random Forest (tuned),0.7003,0.7242,0.0182,"{'max_depth': 5, 'max_features': 0.5, 'min_samples_leaf': 50}"
+forecast-time only,Gradient boosting (tuned),0.6849,0.7103,-0.0373,"{'learning_rate': 0.1, 'max_depth': 2, 'max_iter': 100, 'min_samples_leaf': 20}"

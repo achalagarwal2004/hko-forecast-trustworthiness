@@ -1,0 +1,11 @@
+,odds_ratio,ci_low,ci_high,p
+Intercept,1.2,0.844,1.705,0.31
+"C(exposure, Treatment('Sheltered'))[T.Exposed]",35.667,30.694,41.444,0.0
+"C(exposure, Treatment('Sheltered'))[T.Semi-open]",6.571,5.895,7.324,0.0
+C(season)[T.Spring],1.254,1.069,1.469,0.005
+C(season)[T.Summer],0.874,0.732,1.043,0.135
+C(season)[T.Winter],0.931,0.787,1.102,0.406
+lead_time_days,0.956,0.944,0.968,0.0
+forecast_force_repr,0.421,0.387,0.459,0.0
+has_change,2.138,1.783,2.562,0.0
+has_exposed_caveat,1.583,1.398,1.792,0.0

@@ -1,0 +1,4 @@
+source,n_days,median_spread_C,mean_revision_C,big_revision_pct
+HKO,1012,0.488,0.2872,0.974
+JMA,1012,0.692,0.7401,6.0841
+GFS,1012,0.6455,0.7085,5.1807

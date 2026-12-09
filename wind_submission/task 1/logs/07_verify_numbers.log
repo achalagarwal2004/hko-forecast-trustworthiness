@@ -1,0 +1,36 @@
+0. MAIN TABLE SANITY
+  rows 21904, target dates 2023-01-01..2026-01-09, issue dates 2023-01-01..2025-12-31
+  PASS  one row per (target date, lead, station): 0 duplicates
+  PASS  every forecast issued 2023-01-01..2025-12-31
+  PASS  forecast km/h bands match HKO table (e.g. force 4 -> 19.5 to <30.5 km/h)
+  gale+ rows removed (out of scope): 36
+
+1. RELIABILITY - weighted kappa by lead (file: reliability/reliability_by_lead.csv)
+  PASS  kappa lead 1: recomputed 0.8948 | result file 0.8948
+  PASS  exact-match % lead 1: recomputed 66.8216 | result file 66.8216
+  PASS  kappa lead 9: recomputed 0.4833 | result file 0.4833
+  PASS  exact-match % lead 9: recomputed 32.2878 | result file 32.2878
+
+2. VALIDITY - speed hit rate (file: validity/validity_by_lead.csv)
+  PASS  WGL hit % lead 0: recomputed 77.6119 | result file 77.6119
+  PASS  WGL hit % lead 9: recomputed 53.0706 | result file 53.0706
+  PASS  KP hit % lead 0: recomputed 18.9573 | result file 18.9573
+  PASS  KP hit % lead 9: recomputed 8.8454 | result file 8.8454
+  info: KP observed speed BELOW the forecast band on 88.1% of rows; KP median observed 9.2 km/h
+
+3. VALIDITY - direction hit rate, all leads (file: validity/direction_by_station.csv)
+  PASS  KP direction hit %: recomputed 56.3347 | result file 56.3347
+  PASS  WGL direction hit %: recomputed 58.3507 | result file 58.3507
+  info: both stations pooled: 57.4%
+
+4. SEASON - Waglan speed hit rate, lead 0-9 pooled (file: seasonal/seasonal_validity.csv)
+  PASS  WGL Spring hit %: recomputed 62.8354 | result file 62.8354
+  PASS  WGL Summer hit %: recomputed 56.5828 | result file 56.5828
+  PASS  WGL Autumn hit %: recomputed 60.5748 | result file 60.5748
+  PASS  WGL Winter hit %: recomputed 73.7814 | result file 73.7814
+
+5. SENSITIVITY (information only, not in the proposal)
+  kappa on HKO word categories (light/moderate/fresh...) lead 1: 0.797
+  kappa on HKO word categories (light/moderate/fresh...) lead 9: 0.369
+
+ALL CHECKS PASSED

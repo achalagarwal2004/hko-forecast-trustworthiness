@@ -1,0 +1,7 @@
+hypothesis,factor,contrast,group_test,regression,big_miss_model,random_forest_2025,same_direction_every_year,criteria_met,verdict
+H1,Lead time,8 vs 1 day ahead,True,True,True,True,True,5,Accepted
+H2,Sudden-change day,yes vs no,True,True,True,True,True,5,Accepted
+H3,Spring,spring vs other seasons,True,True,True,True,True,5,Accepted
+H4,Sunshine surprise,≥ 3 h off vs as forecast,True,True,True,True,True,5,Accepted
+H5,Rain forecast,rain vs dry forecast,True,False,False,False,False,1,Rejected
+H5,PSR level,High vs Low,True,False,False,False,True,2,Not confirmed

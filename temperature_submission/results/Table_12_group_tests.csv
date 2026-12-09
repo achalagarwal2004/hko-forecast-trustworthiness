@@ -1,0 +1,7 @@
+factor,test,group_hi,group_lo,mean_hi,mean_lo,n_hi,n_lo,p
+lead,"paired Wilcoxon, same days",7 days ahead,1 day ahead,1.24636,1.01446,1072,1072,0.0
+sudden,"Mann-Whitney, one value per day",Sudden-change days,Other days,1.47782,1.00446,276,818,0.0
+spring,"Mann-Whitney, one value per day",Spring days,Other days,1.40387,1.06764,183,911,0.0
+sun_surprise,"Mann-Whitney, next-day forecasts",Sunshine ≥ 3 h off,Sunshine as forecast,1.15077,0.93596,388,698,3e-05
+rain_fc,"Mann-Whitney, next-day forecasts",Rain forecast,Dry forecast,1.04107,0.95073,745,341,0.04078
+psr_level,"Mann-Whitney, next-day forecasts",PSR Medium High/High,PSR Low/Medium Low,1.08411,0.99609,151,843,0.04925

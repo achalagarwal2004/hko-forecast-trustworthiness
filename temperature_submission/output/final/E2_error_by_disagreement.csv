@@ -1,0 +1,9 @@
+disagreement_quartile,forecasts,mean_abs_error_C,big_miss_rate_pct,version
+Q1 (agree),639,1.134,17.527,raw models
+Q2,632,1.060,14.715,raw models
+Q3,635,1.098,17.323,raw models
+Q4 (disagree),635,1.187,18.898,raw models
+Q1 (agree),636,0.998,13.208,bias-corrected models
+Q2,635,1.061,14.646,bias-corrected models
+Q3,635,1.157,21.102,bias-corrected models
+Q4 (disagree),635,1.264,19.528,bias-corrected models

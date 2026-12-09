@@ -1,0 +1,4 @@
+group,forecasts,big_miss_rate_pct,mean_abs_error_C,model
+Flagged (top 20% risk),509,28.291,1.428,Gradient boosting (tuned)
+Not flagged,2032,14.321,1.043,Gradient boosting (tuned)
+All 2025 forecasts,2541,17.119,1.120,Gradient boosting (tuned)

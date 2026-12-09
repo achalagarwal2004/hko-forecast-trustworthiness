@@ -1,0 +1,4 @@
+,target_days,pct_calls_flipped,pct_days_ever_changed,pct_days_flip_flop,wilcoxon_p_vs_HKO
+HKO,677.0,3.471,15.51,3.988,
+JMA,677.0,5.908,19.645,11.374,0.0
+GFS,677.0,6.918,24.52,11.965,0.0

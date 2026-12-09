@@ -1,0 +1,50 @@
+==============================================================================
+1. INTERVAL VERIFICATION  (coverage must be read WITH band width)
+==============================================================================
+station     n  coverage_pct  coverage_ci_low  coverage_ci_high  mean_band_width_kmh  mean_interval_score
+     KP 10714         11.78            10.37             13.26                15.88                81.31
+    WGL 10884         63.44            61.18             65.78                15.90                33.49
+
+==============================================================================
+2. DIRECTION ERROR  (a bearing wraps: 350 and 10 degrees are 20 apart)
+==============================================================================
+station     n  circular_bias_deg  mean_abs_error_deg  resultant_length_R  in_sector_pct
+     KP 10253             14.981              40.814               0.684         56.335
+    WGL 10538            -15.748              33.990               0.773         58.351
+  bias > 0: observed direction is clockwise of the forecast centre
+
+==============================================================================
+3. SKILL AGAINST BASELINES  (does HKO beat 'what usually happens'?)
+   climatology = 10th-90th percentile, +/-7 days, years before 2023 only
+   persistence = Beaufort band of yesterday's observation
+==============================================================================
+station     n       source  coverage_pct  mean_band_width_kmh  mean_interval_score  skill_vs_climatology  skill_ci_low  skill_ci_high
+     KP 10659 HKO forecast        11.830               15.873               81.186                -6.611        -7.113         -6.109
+     KP 10659  Climatology        89.699                8.386               10.667                   NaN           NaN            NaN
+     KP 10659  Persistence        61.413                6.065               16.972                   NaN           NaN            NaN
+    WGL 10844 HKO forecast        63.501               15.922               33.450                 0.035         0.002          0.070
+    WGL 10844  Climatology        78.440               25.107               34.680                   NaN           NaN            NaN
+    WGL 10844  Persistence        26.143                8.781               80.030                   NaN           NaN            NaN
+  skill > 0: HKO beats climatology; the 95% range shows whether that is clear of 0
+
+==============================================================================
+4. LOGISTIC DRIVER MODEL  (what makes the observed speed land in the band?)
+   standard errors clustered by target date
+==============================================================================
+               term  odds_ratio  ci_low  ci_high  p_value
+C(season)[T.Spring]      1.0165  0.8032   1.2865   0.8916
+C(season)[T.Summer]      0.7984  0.6304   1.0112   0.0618
+C(season)[T.Winter]      1.3197  1.0536   1.6531   0.0158
+     lead_time_days      0.9105  0.8980   0.9232   0.0000
+            exposed     15.1756 12.6697  18.1770   0.0000
+            changed      2.1426  1.7341   2.6473   0.0000
+forecast_force_repr      0.5934  0.5220   0.6745   0.0000
+  n = 21598, pseudo R-squared = 0.264; season baseline = Autumn
+  odds ratio < 1: that factor makes a hit LESS likely
+  caution: 'exposed' is simply WGL vs KP (one station each), and forecast_force_repr
+  partly reflects KP's sheltering (KP rarely reaches the stronger bands).
+[write] validity/interval_scores.csv
+[write] validity/direction_circular_stats.csv
+[write] validity/skill_vs_baselines.csv
+[write] validity/driver_odds_ratios.csv
+[write] data/intermediate/validity_scored.csv

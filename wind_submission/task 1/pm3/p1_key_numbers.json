@@ -1,0 +1,28 @@
+{
+ "n_rows": 113245,
+ "n_dates": 1103,
+ "counts": {
+  "con": {
+   "hko_beats": 13,
+   "hko_worse": 0,
+   "cor_beats": 13
+  },
+  "clim": {
+   "hko_beats": 0,
+   "hko_worse": 10,
+   "cor_beats": 13
+  },
+  "per": {
+   "hko_beats": 5,
+   "hko_worse": 8,
+   "cor_beats": 13
+  }
+ },
+ "overall_IS": {
+  "hko": 65.41780211046846,
+  "cor": 16.513661624400687,
+  "con": 87.99149631330302,
+  "clim": 18.914463331714423,
+  "per": 39.55486776458122
+ }
+}

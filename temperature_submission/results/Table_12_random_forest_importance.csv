@@ -1,0 +1,7 @@
+factor,rf_importance_C,rf_importance_sd
+lead,0.00918,0.00206
+sudden,0.03466,0.0037
+spring,0.00642,0.00172
+sun_surprise,0.01704,0.0028
+rain_fc,-0.00069,0.00185
+psr_level,-0.00212,0.00201

@@ -1,0 +1,112 @@
+{
+ "decomposition": [
+  {
+   "station": "TC",
+   "bias_share": 2.97,
+   "scaling_share": 3.21,
+   "unexplained_share": 93.82,
+   "RMSE": 8.16,
+   "RMSE_after_linear_fix": 7.91
+  },
+  {
+   "station": "GI",
+   "bias_share": 10.33,
+   "scaling_share": 6.57,
+   "unexplained_share": 83.1,
+   "RMSE": 7.9,
+   "RMSE_after_linear_fix": 7.2
+  },
+  {
+   "station": "WGL",
+   "bias_share": 9.37,
+   "scaling_share": 0.0,
+   "unexplained_share": 90.63,
+   "RMSE": 8.57,
+   "RMSE_after_linear_fix": 8.16
+  },
+  {
+   "station": "CCH",
+   "bias_share": 44.18,
+   "scaling_share": 7.63,
+   "unexplained_share": 48.18,
+   "RMSE": 9.49,
+   "RMSE_after_linear_fix": 6.59
+  },
+  {
+   "station": "SC",
+   "bias_share": 54.16,
+   "scaling_share": 10.66,
+   "unexplained_share": 35.18,
+   "RMSE": 10.14,
+   "RMSE_after_linear_fix": 6.01
+  },
+  {
+   "station": "HKA",
+   "bias_share": 66.02,
+   "scaling_share": 16.47,
+   "unexplained_share": 17.52,
+   "RMSE": 10.96,
+   "RMSE_after_linear_fix": 4.59
+  },
+  {
+   "station": "LFS",
+   "bias_share": 77.2,
+   "scaling_share": 13.9,
+   "unexplained_share": 8.9,
+   "RMSE": 13.04,
+   "RMSE_after_linear_fix": 3.89
+  },
+  {
+   "station": "SE",
+   "bias_share": 84.34,
+   "scaling_share": 10.72,
+   "unexplained_share": 4.94,
+   "RMSE": 15.29,
+   "RMSE_after_linear_fix": 3.4
+  },
+  {
+   "station": "SF",
+   "bias_share": 81.52,
+   "scaling_share": 10.35,
+   "unexplained_share": 8.13,
+   "RMSE": 15.57,
+   "RMSE_after_linear_fix": 4.44
+  },
+  {
+   "station": "KP",
+   "bias_share": 85.95,
+   "scaling_share": 11.1,
+   "unexplained_share": 2.95,
+   "RMSE": 15.41,
+   "RMSE_after_linear_fix": 2.65
+  },
+  {
+   "station": "SHA",
+   "bias_share": 88.92,
+   "scaling_share": 9.02,
+   "unexplained_share": 2.06,
+   "RMSE": 18.18,
+   "RMSE_after_linear_fix": 2.61
+  },
+  {
+   "station": "TKL",
+   "bias_share": 89.29,
+   "scaling_share": 7.8,
+   "unexplained_share": 2.91,
+   "RMSE": 18.23,
+   "RMSE_after_linear_fix": 3.11
+  },
+  {
+   "station": "JKB",
+   "bias_share": 90.49,
+   "scaling_share": 8.47,
+   "unexplained_share": 1.04,
+   "RMSE": 18.33,
+   "RMSE_after_linear_fix": 1.87
+  }
+ ],
+ "verdict_changes_raw": 3,
+ "verdict_changes_cor": 1,
+ "revisions_territory_wide": 1844,
+ "revision_share_of_pairs_pct": 24.05740378343118
+}

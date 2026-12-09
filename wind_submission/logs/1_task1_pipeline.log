@@ -1,0 +1,11 @@
+
+===== run_all.py (13 s) =====
+--> 00_tests
+--> 01_build_dataset
+--> 02_data_quality
+--> 03_analyse
+--> 04_metrics_advanced
+--> 05_figures_advanced
+--> 06_seasonal_analysis
+--> 07_verify_numbers
+all steps finished - see logs/

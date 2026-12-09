@@ -1,0 +1,191 @@
+{
+ "t1": {
+  "lead": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "is_hko": [
+   62.5,
+   63.4,
+   63.9,
+   64.7,
+   65.6,
+   67.6,
+   68.0,
+   67.5
+  ],
+  "is_cor": [
+   14.6,
+   15.2,
+   15.7,
+   16.0,
+   16.9,
+   17.6,
+   17.9,
+   18.2
+  ],
+  "is_clim": [
+   18.5,
+   18.8,
+   18.8,
+   18.8,
+   19.1,
+   19.1,
+   19.1,
+   19.1
+  ],
+  "is_per": [
+   36.3,
+   38.2,
+   39.7,
+   40.7,
+   40.2,
+   40.9,
+   40.9,
+   39.5
+  ]
+ },
+ "t2_overall": {
+  "hko": 16.05,
+  "jma": 15.91,
+  "gfs": 15.5
+ },
+ "t2_as_published": {
+  "hko": 62.7,
+  "jma": 40.8,
+  "gfs": 46.4
+ },
+ "t2_pct_hko_better": {
+  "jma": 42.9,
+  "gfs": 42.7
+ },
+ "t2_season": [
+  {
+   "group": "Autumn",
+   "days": 122,
+   "score_hko": 17.96,
+   "score_jma": 16.04,
+   "score_gfs": 16.61,
+   "pct_hko_better_than_jma": 28.86,
+   "pct_hko_better_than_gfs": 38.55
+  },
+  {
+   "group": "Spring",
+   "days": 122,
+   "score_hko": 15.01,
+   "score_jma": 14.07,
+   "score_gfs": 14.24,
+   "pct_hko_better_than_jma": 42.4,
+   "pct_hko_better_than_gfs": 37.26
+  },
+  {
+   "group": "Summer",
+   "days": 306,
+   "score_hko": 16.2,
+   "score_jma": 17.56,
+   "score_gfs": 16.33,
+   "pct_hko_better_than_jma": 52.98,
+   "pct_hko_better_than_gfs": 47.09
+  },
+  {
+   "group": "Winter",
+   "days": 162,
+   "score_hko": 15.12,
+   "score_jma": 14.06,
+   "score_gfs": 14.04,
+   "pct_hko_better_than_jma": 34.36,
+   "pct_hko_better_than_gfs": 41.45
+  }
+ ],
+ "t2_year": [
+  {
+   "group": 2024,
+   "days": 347,
+   "score_hko": 15.94,
+   "score_jma": 15.11,
+   "score_gfs": 15.25,
+   "pct_hko_better_than_jma": 44.8,
+   "pct_hko_better_than_gfs": 38.96
+  },
+  {
+   "group": 2025,
+   "days": 365,
+   "score_hko": 16.16,
+   "score_jma": 16.67,
+   "score_gfs": 15.73,
+   "pct_hko_better_than_jma": 41.01,
+   "pct_hko_better_than_gfs": 46.18
+  }
+ ],
+ "t2_lead": [
+  {
+   "group": 1,
+   "days": 709,
+   "score_hko": 14.67,
+   "score_jma": 13.18,
+   "score_gfs": 13.37,
+   "pct_hko_better_than_jma": 32.52,
+   "pct_hko_better_than_gfs": 35.96
+  },
+  {
+   "group": 2,
+   "days": 710,
+   "score_hko": 15.13,
+   "score_jma": 13.76,
+   "score_gfs": 14.14,
+   "pct_hko_better_than_jma": 34.99,
+   "pct_hko_better_than_gfs": 37.67
+  },
+  {
+   "group": 3,
+   "days": 709,
+   "score_hko": 15.5,
+   "score_jma": 14.7,
+   "score_gfs": 14.6,
+   "pct_hko_better_than_jma": 39.35,
+   "pct_hko_better_than_gfs": 39.59
+  },
+  {
+   "group": 4,
+   "days": 708,
+   "score_hko": 15.83,
+   "score_jma": 15.7,
+   "score_gfs": 15.19,
+   "pct_hko_better_than_jma": 41.5,
+   "pct_hko_better_than_gfs": 40.62
+  },
+  {
+   "group": 5,
+   "days": 708,
+   "score_hko": 16.54,
+   "score_jma": 16.95,
+   "score_gfs": 16.17,
+   "pct_hko_better_than_jma": 46.47,
+   "pct_hko_better_than_gfs": 45.24
+  },
+  {
+   "group": 6,
+   "days": 707,
+   "score_hko": 17.1,
+   "score_jma": 18.18,
+   "score_gfs": 17.0,
+   "pct_hko_better_than_jma": 50.23,
+   "pct_hko_better_than_gfs": 47.26
+  },
+  {
+   "group": 7,
+   "days": 706,
+   "score_hko": 17.59,
+   "score_jma": 18.94,
+   "score_gfs": 18.05,
+   "pct_hko_better_than_jma": 55.03,
+   "pct_hko_better_than_gfs": 52.41
+  }
+ ]
+}

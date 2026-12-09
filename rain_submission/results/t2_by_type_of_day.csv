@@ -1,0 +1,10 @@
+group,condition,n,HKO_pct_right,JMA_pct_right,GFS_pct_right
+Rain days: amount,10–30 mm,320,26.2,27.5,34.4
+Rain days: amount,30–70 mm,210,44.8,39.0,40.5
+Rain days: amount,≥ 70 mm,147,62.6,58.5,44.9
+Rain days: spread,widespread (8-stn mean ≥ 10),574,44.3,42.0,39.4
+Rain days: spread,local (HQ only),103,15.5,14.6,34.0
+Rain days: start,first wet day,390,27.2,28.7,24.9
+Rain days: start,wet day after wet day,287,57.1,50.2,57.1
+Dry days,wet season,1570,89.9,85.9,85.8
+Dry days,dry season,2681,98.4,98.2,98.7

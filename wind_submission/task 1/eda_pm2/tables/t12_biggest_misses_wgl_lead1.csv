@@ -1,0 +1,13 @@
+target_date,forecast_wind_text,expected_speed_min_kmh,expected_speed_max_kmh,obs_speed,miss_kmh
+2023-09-03,East to southeast force 5 to 6.,30.5,51.5,13.8,-16.7
+2023-04-22,"East force 4, occasionally force 5 offshore at first.",19.5,30.5,47.1,16.6
+2024-04-22,South to southwest force 4 to 5.,19.5,40.5,3.8,-15.7
+2025-07-11,South to southwest force 4 to 5.,19.5,40.5,5.0,-14.5
+2023-09-01,"North to northwest force 5 to 6, occasionally up to force 8 offshore and on high ground.",30.5,51.5,65.9,14.400000000000006
+2023-07-28,"West to northwest force 5, force 6 offshore and on high ground. Becoming southwest.",30.5,40.5,16.6,-13.899999999999999
+2023-07-29,"South to southwest force 5, occasionally force 6 on high ground and offshore at first.",30.5,40.5,18.0,-12.5
+2024-05-29,"East force 4 to 5, occasionally force 6 offshore.",19.5,40.5,51.1,10.600000000000001
+2024-06-07,East to southeast force 3.,12.5,19.5,29.7,10.2
+2023-07-17,"East to southeast force 5 to 6, occasionally up to force 8 offshore and on high ground.",30.5,51.5,61.4,9.899999999999999
+2025-07-21,"Southeast force 6 to 7 at first, up to force 8 offshore and on high ground, southeast force 5 to 6 later.",30.5,62.5,20.7,-9.8
+2023-10-18,"East force 5, force 6 offshore, up to force 7 on high ground.",30.5,40.5,50.3,9.799999999999997

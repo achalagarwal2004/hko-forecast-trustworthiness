@@ -1,0 +1,114 @@
+
+===== fr_tables.py (1 s) =====
+step  n_days  mean_abs_change_force  pct_changed  pct_up  pct_down  pct_change_le_half
+8->7    1095                   0.20        32.97   19.09     13.88               79.50
+7->6    1095                   0.17        28.04   15.16     12.88               80.46
+6->5    1095                   0.16        25.94   11.96     13.97               78.17
+5->4    1094                   0.15        25.41   13.16     12.25               81.29
+4->3    1094                   0.12        18.83    9.41      9.41               80.58
+3->2    1094                   0.11        17.64    8.14      9.51               79.79
+2->1    1091                   0.11        19.71   10.08      9.62               86.51
+1->0    1076                   0.20        33.18   12.45     20.72               82.35
+median SD across leads 0-8 (force): 0.248 mean: 0.285
+ lead     n  hit_hko  hit_cor  width_hko  width_cor  is_hko  is_cor  is_clim  is_per  median_station_spearman
+    1 14128    35.79    78.47      16.80      10.20   62.52   14.59    18.53   36.35                     0.55
+    2 14162    34.26    78.44      16.44      10.52   63.44   15.21    18.83   38.25                     0.54
+    3 14158    33.68    78.85      16.41      10.82   63.95   15.68    18.82   39.70                     0.51
+    4 14154    32.71    79.20      16.12      11.12   64.72   16.04    18.82   40.69                     0.48
+    5 14165    31.56    78.36      15.86      11.42   65.63   16.91    19.07   40.19                     0.41
+    6 14163    29.76    78.18      15.53      11.75   67.57   17.57    19.08   40.86                     0.34
+    7 14159    28.69    78.29      15.16      12.02   68.03   17.93    19.08   40.89                     0.30
+    8 14156    27.61    78.67      14.52      12.23   67.48   18.17    19.08   39.50                     0.26
+overall: {'hit_hko': 31.8, 'hit_cor': 78.6} {'is_hko': 65.42, 'is_cor': 16.51, 'is_clim': 18.91, 'is_per': 39.55, 'w_hko': 15.85, 'w_cor': 11.26} 113245
+           hit_hko  hit_cor
+exposure                   
+Exposed       59.6     78.6
+Semi-open     23.8     78.2
+Sheltered      5.0     78.8
+
+===== fr_factor_checks.py (3 s) =====
+               factor  other_days  problem_days  group_gap_kmh  group_ci_lo  group_ci_hi  reg_extra_kmh  reg_p  bigmiss_odds  bigmiss_p  gbm_loss_if_hidden_pct  gbm_ci_lo  same_dir_2023_24_25  checks_passed        verdict
+0        H1 Lead time       4.557         5.273          0.716        0.458        0.968          0.955  0.000         1.583      0.000                   1.404      0.793                 True              5       Accepted
+1   H2 Sheltered site       1.840         8.723          6.884        6.627        7.139          6.876  0.000        25.281      0.000                  50.948     46.816                 True              5       Accepted
+2  H3 Strong forecast       4.352         6.692          2.341        2.066        2.598          2.373  0.000         4.018      0.000                  15.127     12.872                 True              5       Accepted
+3              Spring       5.186         3.829         -1.357       -1.696       -1.003         -0.981  0.000         0.632      0.000                   1.125      0.317                False              1       Rejected
+4      Northeast wind       4.410         5.148          0.738        0.374        1.081          0.152  0.376         1.155      0.162                   0.730      0.323                False              2  Not confirmed
+5        3+ revisions       5.143         4.614         -0.529       -0.833       -0.215         -0.015  0.917         0.931      0.386                   2.734      1.986                False              1       Rejected
+{'ols_r2': 0.36218828656349844, 'gbm_r2_train': 0.4232555511912124, 'gbm_r2_test': 0.39844377751528115, 'n_rows': 112785, 'n_days': 1098, 'big_miss_rate': 0.19456488008157113}
+
+===== fr_models.py (110 s) =====
+rf 3 20 3.1151
+rf 3 50 3.1151
+rf 3 100 3.1151
+rf 5 20 3.0819
+rf 5 50 3.0818
+rf 5 100 3.081
+rf 8 20 3.0885
+rf 8 50 3.0874
+rf 8 100 3.0835
+rf None 20 3.0902
+rf None 50 3.0883
+rf None 100 3.084
+part a done
+gb 0.03 2 100 20 3.2235
+gb 0.03 2 100 50 3.2235
+gb 0.03 2 300 20 3.1306
+gb 0.03 2 300 50 3.1306
+gb 0.03 3 100 20 3.1347
+gb 0.03 3 100 50 3.1347
+gb 0.03 3 300 20 3.0817
+gb 0.03 3 300 50 3.0839
+gb 0.03 None 100 20 3.1073
+gb 0.03 None 100 50 3.1071
+gb 0.03 None 300 20 3.0835
+gb 0.03 None 300 50 3.0855
+gb 0.1 2 100 20 3.125
+gb 0.1 2 100 50 3.125
+gb 0.1 2 300 20 3.1013
+gb 0.1 2 300 50 3.1013
+gb 0.1 3 100 20 3.081
+gb 0.1 3 100 50 3.0825
+gb 0.1 3 300 20 3.0796
+gb 0.1 3 300 50 3.082
+gb 0.1 None 100 20 3.0839
+gb 0.1 None 100 50 3.0858
+gb 0.1 None 300 20 3.0839
+gb 0.1 None 300 50 3.0858
+                             model                                       settings  cv_mae  test_mae  test_r2
+            Baseline (median miss)                                              -     NaN    4.1837  -0.0439
+                 Linear regression                                              -  3.2118    3.1369   0.3549
+      Random forest (PM3 settings)                         150 trees, min leaf 50  3.0882    2.9967   0.3984
+             Random forest (tuned)                          depth 5, min leaf 100  3.0810    3.0136   0.3970
+         Gradient boosting (tuned) rate 0.1, depth 3, 300 iterations, min leaf 20  3.0796    2.9964   0.3996
+Linear regression without location                                              -     NaN    4.1434   0.0456
+rows train/test 74705 38080 fold sd of linear CV: 0.246
+
+===== fr_figures.py (1 s) =====
+ok
+
+===== fr_extra_numbers.py (2 s) =====
+{
+ "obs_between_integer_ranges_pct": 13.1,
+ "kappa_all_leads_ordinary": 0.69,
+ "kappa_all_leads_strong_monsoon": 0.29,
+ "kappa_all_leads_typhoon": 0.52,
+ "force_changes_per_day_typhoon": 2.2,
+ "force_changes_per_day_ordinary": 1.7,
+ "corrected_score_by_day_type": {
+  "ordinary": {
+   "is_hko": 14.1,
+   "is_jma": 13.9,
+   "is_gfs": 13.7
+  },
+  "strong_monsoon": {
+   "is_hko": 25.2,
+   "is_jma": 24.0,
+   "is_gfs": 22.6
+  },
+  "typhoon": {
+   "is_hko": 30.2,
+   "is_jma": 31.2,
+   "is_gfs": 29.8
+  }
+ }
+}

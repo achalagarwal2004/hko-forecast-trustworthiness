@@ -1,0 +1,16 @@
+forecast,cor,cor,cor,cor,hko,hko,hko,hko
+metric,IS a=0.1,IS a=0.2,IS a=0.5,MAE,IS a=0.1,IS a=0.2,IS a=0.5,MAE
+station,,,,,,,,
+TC,better,better,better,better,worse,n.s.,better,better
+GI,better,better,better,better,worse,n.s.,better,n.s.
+WGL,better,better,better,better,worse,n.s.,better,better
+CCH,better,better,better,better,worse,worse,worse,worse
+SC,better,better,better,better,worse,worse,worse,worse
+HKA,better,better,better,better,worse,worse,worse,worse
+LFS,better,better,better,n.s.,worse,worse,worse,worse
+SE,better,better,better,better,worse,worse,worse,worse
+SF,better,better,better,better,worse,worse,worse,worse
+KP,better,better,better,better,worse,worse,worse,worse
+SHA,better,better,better,better,worse,worse,worse,worse
+TKL,better,better,better,better,worse,worse,worse,worse
+JKB,better,better,better,better,worse,worse,worse,worse

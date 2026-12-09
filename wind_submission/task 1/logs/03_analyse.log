@@ -1,0 +1,70 @@
+rows in main table after removing gale+ forecasts: 21868
+
+===== RELIABILITY (vs the lead-0 or lead-1 forecast for the same day) =====
+target dates with a reference forecast: 1092
+ lead_time_days  n_target_dates  exact_match_pct  within_1_force_pct  weighted_kappa  kappa_meaning
+              1            1076           66.822              99.257           0.895 almost perfect
+              2            1091           57.745              98.625           0.854 almost perfect
+              3            1090           53.761              97.339           0.810 almost perfect
+              4            1089           49.128              96.051           0.758    substantial
+              5            1088           45.129              94.118           0.686    substantial
+              6            1087           42.594              92.180           0.617    substantial
+              7            1086           37.569              91.344           0.538       moderate
+              8            1085           32.627              90.507           0.485       moderate
+              9            1084           32.288              90.406           0.483       moderate
+
+===== SPEED VALIDITY: observed daily mean inside forecast band =====
+station  lead_time_days    n  hit_pct  below_pct  above_pct
+     KP               0 1055     19.0       81.0        0.0
+     KP               1 1070     13.6       86.4        0.0
+     KP               2 1073     12.1       87.9        0.0
+     KP               3 1073     12.2       87.8        0.0
+     KP               4 1073     11.4       88.6        0.0
+     KP               5 1074     11.7       88.2        0.1
+     KP               6 1074     10.0       89.8        0.3
+     KP               7 1074     10.2       89.7        0.1
+     KP               8 1074      8.9       91.0        0.1
+     KP               9 1074      8.8       91.0        0.2
+    WGL               0 1072     77.6       18.0        4.4
+    WGL               1 1087     71.2       22.5        6.3
+    WGL               2 1090     68.8       23.2        8.0
+    WGL               3 1090     67.7       24.1        8.2
+    WGL               4 1090     66.0       25.2        8.8
+    WGL               5 1091     62.1       27.0       10.8
+    WGL               6 1091     58.3       29.5       12.2
+    WGL               7 1091     56.7       30.6       12.6
+    WGL               8 1091     53.2       31.5       15.3
+    WGL               9 1091     53.1       31.7       15.2
+
+all leads pooled:
+station     n  target_dates  hit_pct  below_pct  above_pct  median_observed_kmh  median_band_min_kmh  median_band_max_kmh
+     KP 10714          1083     11.8       88.1        0.1                  9.2                 19.5                 30.5
+    WGL 10884          1100     63.4       26.4       10.2                 20.6                 19.5                 30.5
+
+===== DIRECTION VALIDITY: observed direction inside forecast sector =====
+station     n  hit_pct
+     KP 10253     56.3
+    WGL 10538     58.4
+station           KP   WGL
+lead_time_days            
+0               63.9  66.6
+1               62.7  63.0
+2               62.5  63.7
+3               60.3  63.1
+4               59.2  61.2
+5               56.1  58.5
+6               53.1  56.8
+7               51.4  53.3
+8               47.4  49.2
+9               47.4  49.0
+[write] reliability/reliability_by_lead.csv
+[write] reliability/reliability_by_lead.png
+[write] validity/validity_by_lead.csv
+[write] validity/validity_overall.csv
+[write] validity/validity_by_lead.png
+[write] validity/direction_by_station.csv
+[write] validity/direction_by_lead.csv
+
+[stderr]
+findfont: Failed to find font weight 600 for DejaVu Sans, now using 700.
+findfont: Failed to find font weight 600 for DejaVu Sans, now using 700.

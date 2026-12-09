@@ -1,0 +1,33 @@
+{
+ "verdict": "PARTLY SUPPORTED",
+ "part_a": true,
+ "part_b": false,
+ "wgl": {
+  "threshold_kmh": 8.9,
+  "n_big": 435.0,
+  "days_share_pct": 6.102,
+  "big_miss_share_pct": 25.747,
+  "big_lo": 16.299,
+  "big_hi": 35.262,
+  "over_representation": 4.219,
+  "or_lo": 2.886,
+  "or_hi": 5.646,
+  "hit_flag_pct": 49.338,
+  "hit_other_pct": 63.879,
+  "mean_miss_flag": 5.005,
+  "mean_miss_other": 1.579
+ },
+ "year_gap_all": 3.6,
+ "year_gap_without_tc": 3.8,
+ "gap_closed": -0.07,
+ "year_gap_ci_all": [
+  -1.6,
+  8.4
+ ],
+ "year_gap_ci_wo": [
+  -1.1,
+  8.8
+ ],
+ "big_misses_windier_share": 0.432,
+ "n_tc_days_study": 67
+}

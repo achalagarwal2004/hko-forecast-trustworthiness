@@ -1,0 +1,6 @@
+,coef,ci_low,ci_high,p
+Intercept,-0.2973,-0.6804,0.0857,0.1282
+"C(season, Treatment('Winter'))[T.Shoulder]",1.7472,1.338,2.1565,0.0
+"C(season, Treatment('Winter'))[T.Summer]",4.9786,4.5902,5.3671,0.0
+lead_time_days,0.1428,0.0608,0.2248,0.0006
+day0,1.8938,1.2722,2.5153,0.0

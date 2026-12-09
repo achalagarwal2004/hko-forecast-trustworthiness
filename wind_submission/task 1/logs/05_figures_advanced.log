@@ -1,0 +1,4 @@
+[write] reliability/reliability_kappa.png
+[write] validity/skill_vs_baselines.png
+[write] validity/driver_odds_ratios.png
+[write] validity/direction_circular_error.png

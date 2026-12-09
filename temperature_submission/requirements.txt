@@ -1,0 +1,14 @@
+# Temperature analysis (COMP3522 Group A5). Tested with Python 3.10, 3.13 and 3.14.
+# Versions in brackets are the ones used for the final check run.
+numpy>=2.0           # (2.2.6)
+pandas>=2.2          # (2.3.3)
+scipy>=1.13          # (1.18.1)
+matplotlib>=3.8      # (3.11.2)
+scikit-learn>=1.5    # (1.7.2)
+statsmodels>=0.14    # (0.15.0)
+
+# To open and run Temperature_Final.ipynb
+jupyter
+
+# Only for the download scripts in src/ (not needed to run the analysis)
+requests

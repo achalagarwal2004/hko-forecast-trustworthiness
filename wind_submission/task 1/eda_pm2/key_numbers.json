@@ -1,0 +1,297 @@
+{
+  "check_kp_wgl_rows_compared": 2183,
+  "check_kp_wgl_mismatches": 0,
+  "forecast_bands_top3": [
+    {
+      "band": "4-5",
+      "pct": 32.5
+    },
+    {
+      "band": "3-4",
+      "pct": 21.1
+    },
+    {
+      "band": "4-4",
+      "pct": 20.6
+    }
+  ],
+  "share_forecasts_touching_force4": 77.4,
+  "hit_range_by_station": {
+    "TC": 66.8,
+    "GI": 66.8,
+    "WGL": 63.0,
+    "CCH": 52.8,
+    "SC": 48.3,
+    "HKA": 41.7,
+    "LFS": 25.5,
+    "SE": 13.7,
+    "SF": 14.4,
+    "KP": 11.3,
+    "SHA": 4.0,
+    "TKL": 3.2,
+    "JKB": 1.7
+  },
+  "rho_by_station": {
+    "TC": 0.548,
+    "GI": 0.542,
+    "WGL": 0.643,
+    "CCH": 0.51,
+    "SC": 0.45,
+    "HKA": 0.383,
+    "LFS": 0.35,
+    "SE": 0.361,
+    "SF": 0.244,
+    "KP": 0.428,
+    "SHA": 0.337,
+    "TKL": 0.348,
+    "JKB": 0.488
+  },
+  "mean_obs_by_station": {
+    "TC": 22.5,
+    "GI": 21.3,
+    "WGL": 21.2,
+    "CCH": 17.5,
+    "SC": 16.4,
+    "HKA": 15.0,
+    "LFS": 12.5,
+    "SE": 9.9,
+    "SF": 9.9,
+    "KP": 9.6,
+    "SHA": 6.8,
+    "TKL": 6.7,
+    "JKB": 6.5
+  },
+  "corr_meanwind_hit": 0.995,
+  "corr_meanwind_rho": 0.735,
+  "sheltered_urban_vs_rural_mean": {
+    "SHA": 6.8,
+    "JKB": 6.5,
+    "KP": 9.6,
+    "TKL": 6.7
+  },
+  "rho_lead1_vs_lead9": {
+    "TC": [
+      0.686,
+      0.372
+    ],
+    "GI": [
+      0.682,
+      0.347
+    ],
+    "WGL": [
+      0.779,
+      0.465
+    ],
+    "CCH": [
+      0.643,
+      0.341
+    ],
+    "SC": [
+      0.556,
+      0.309
+    ],
+    "HKA": [
+      0.5,
+      0.234
+    ],
+    "LFS": [
+      0.447,
+      0.218
+    ],
+    "SE": [
+      0.469,
+      0.224
+    ],
+    "SF": [
+      0.362,
+      0.106
+    ],
+    "KP": [
+      0.545,
+      0.266
+    ],
+    "SHA": [
+      0.428,
+      0.236
+    ],
+    "TKL": [
+      0.434,
+      0.231
+    ],
+    "JKB": [
+      0.59,
+      0.332
+    ]
+  },
+  "hit_by_exposure_year": {
+    "Exposed": {
+      "2023": 55.7,
+      "2024": 62.4,
+      "2025": 60.4
+    },
+    "Semi-open": {
+      "2023": 20.3,
+      "2024": 25.7,
+      "2025": 25.6
+    },
+    "Sheltered": {
+      "2023": 5.0,
+      "2024": 4.9,
+      "2025": 5.1
+    }
+  },
+  "wgl_hit_by_year": {
+    "2023": 60.5,
+    "2024": 64.1,
+    "2025": 64.1
+  },
+  "hit_by_change_flag": {
+    "Exposed": {
+      "false": 58.5,
+      "true": 71.4
+    },
+    "Semi-open": {
+      "false": 23.1,
+      "true": 31.9
+    },
+    "Sheltered": {
+      "false": 4.5,
+      "true": 10.8
+    }
+  },
+  "offshore_caveat": {
+    "CCH": {
+      "n": 2035,
+      "hit_general": 56.1,
+      "hit_with_offshore": 58.8,
+      "above_general": 3.4
+    },
+    "GI": {
+      "n": 2021,
+      "hit_general": 72.3,
+      "hit_with_offshore": 80.9,
+      "above_general": 10.0
+    },
+    "SC": {
+      "n": 2035,
+      "hit_general": 44.5,
+      "hit_with_offshore": 46.8,
+      "above_general": 2.5
+    },
+    "TC": {
+      "n": 2035,
+      "hit_general": 68.2,
+      "hit_with_offshore": 82.0,
+      "above_general": 16.0
+    },
+    "WGL": {
+      "n": 2033,
+      "hit_general": 70.9,
+      "hit_with_offshore": 84.7,
+      "above_general": 15.7
+    }
+  },
+  "direction_hit_by_family": {
+    "E": {
+      "HKA": 82.5,
+      "KP": 84.7,
+      "SHA": 59.1,
+      "WGL": 60.0,
+      "n_WGL": 2421
+    },
+    "N\u2013NE (monsoon)": {
+      "HKA": 63.8,
+      "KP": 65.4,
+      "SHA": 68.0,
+      "WGL": 67.1,
+      "n_WGL": 3384
+    },
+    "SE": {
+      "HKA": 28.5,
+      "KP": 16.3,
+      "SHA": 21.9,
+      "WGL": 28.4,
+      "n_WGL": 922
+    },
+    "S\u2013SW\u2013W (summer)": {
+      "HKA": 57.4,
+      "KP": 24.1,
+      "SHA": 51.4,
+      "WGL": 55.8,
+      "n_WGL": 1710
+    }
+  },
+  "speed_hit_by_dir_family": {
+    "E": {
+      "KP": 11.0,
+      "WGL": 64.4
+    },
+    "N\u2013NE (monsoon)": {
+      "KP": 5.1,
+      "WGL": 69.1
+    },
+    "SE": {
+      "KP": 15.8,
+      "WGL": 47.3
+    },
+    "S\u2013SW\u2013W (summer)": {
+      "KP": 10.8,
+      "WGL": 60.4
+    }
+  },
+  "instability_vs_hit": {
+    "Never revised": {
+      "Exposed": 68.3,
+      "Semi-open": 14.9,
+      "Sheltered": 1.4,
+      "n_days": 222
+    },
+    "1\u20132 revisions": {
+      "Exposed": 65.7,
+      "Semi-open": 26.0,
+      "Sheltered": 5.5,
+      "n_days": 580
+    },
+    "3+ revisions": {
+      "Exposed": 70.1,
+      "Semi-open": 37.1,
+      "Sheltered": 10.1,
+      "n_days": 287
+    }
+  },
+  "instability_by_season": {
+    "Autumn": 1.71,
+    "Spring": 1.76,
+    "Summer": 1.95,
+    "Winter": 1.33
+  },
+  "share_days_never_revised": 20.4,
+  "gale_target_dates": [
+    "2023-07-17",
+    "2023-09-01",
+    "2023-09-02",
+    "2023-10-08",
+    "2023-10-09",
+    "2024-09-06",
+    "2024-11-14",
+    "2025-07-20",
+    "2025-09-08",
+    "2025-09-23",
+    "2025-09-24"
+  ],
+  "logit_odds_ratios": {
+    "Intercept": 1.2,
+    "C(exposure, Treatment('Sheltered'))[T.Exposed]": 35.67,
+    "C(exposure, Treatment('Sheltered'))[T.Semi-open]": 6.57,
+    "C(season)[T.Spring]": 1.25,
+    "C(season)[T.Summer]": 0.87,
+    "C(season)[T.Winter]": 0.93,
+    "lead_time_days": 0.96,
+    "forecast_force_repr": 0.42,
+    "has_change": 2.14,
+    "has_exposed_caveat": 1.58
+  },
+  "n_scored_rows": 141617,
+  "n_target_dates": 1105,
+  "n_stations": 13
+}
